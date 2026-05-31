@@ -1,0 +1,17 @@
+{
+  "compressedengineering.jei.assembler_title": "เครื่องประกอบ",
+  "compressedengineering.jei.excavator_title": "แร่ของเครื่องขุด",
+  "compressedengineering.jei.basefailchance": "โอกาสพื้นฐานที่จะได้รับของเสีย: %s",
+  "compressedengineering.jei.basefailchance_nospoils": "โอกาสที่จะไม่ได้รับสิ่งใด: %s",
+  "compressedengineering.jei.outputchance": "โอกาส: %s",
+  "compressedengineering.jei.dimensions_list": "รหัสมิติที่อนุญาต:",
+  "compressedengineering.jei.spoils_guide": "เครื่องขุดอาจล้มเหลวในการผลิตผลลัพธ์และผลิตของเสียแทน การตรวจสอบนี้ดำเนินการสองครั้ง ครั้งแรกด้วยโอกาสล้มเหลวพื้นฐานของแร่ และครั้งที่สองด้วยโอกาสที่ขึ้นอยู่กับความอิ่มตัว ซึ่งกำหนดโดยระยะห่างของเครื่องขุดจากจุดกึ่งกลางของแร่",
+  "compressedengineering.jei.core_sample_disclaimer": "ข้อจำกัดความรับผิดชอบ: ตัวอย่างแกนนี้มีไว้เพื่อเป็นตัวอย่างเท่านั้น และไม่ได้สะท้อนถึงแร่ในโลกนี้",
+  "compressedengineering.jei.vein_weight_1": "น้ำหนัก: %s",
+  "compressedengineering.jei.vein_weight_2": "ค่าน้ำหนักที่สูงกว่าจะทำให้แร่ปรากฏบ่อยขึ้นเมื่อเทียบกับแร่อื่น",
+  "compressedengineering.jei.blastfuel": "การเพิ่มตัวให้ความร้อนเตาเผาจะให้เวลาเผาไหม้ดังต่อไปนี้:",
+  "compressedengineering.jei.blastfuel.hover": "<- ข้อมูลเพิ่มเติม",
+  "compressedengineering.jei.no_preheaters": "ไม่มีตัวให้ความร้อน: %s วินาที (ความเร็ว %sx)",
+  "compressedengineering.jei.one_preheater": "ตัวให้ความร้อนหนึ่งตัว: %s วินาที (ความเร็ว %sx)",
+  "compressedengineering.jei.both_preheaters": "ตัวให้ความร้อนทั้งสอง: %s วินาที (ความเร็ว %sx)"
+}

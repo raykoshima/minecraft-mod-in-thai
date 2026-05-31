@@ -1,0 +1,7 @@
+{
+  "config.defaultoptions.title": "ตัวเลือกเริ่มต้น",
+  "config.defaultoptions.defaultDifficulty": "ระดับความยากเริ่มต้น",
+  "config.defaultoptions.defaultDifficulty.tooltip": "ระดับความยากเริ่มต้นที่ถูกเลือกสำหรับโลกที่สร้างใหม่",
+  "config.defaultoptions.lockDifficulty": "ล็อคระดับความยาก",
+  "config.defaultoptions.lockDifficulty.tooltip": "ตั้งค่าเป็น true หากต้องการล็อคระดับความยากของโลกใหม่ให้ตรงกับค่าเริ่มต้นที่กำหนด ผู้เล่นจะไม่สามารถปลดล็อคได้หากไม่ใช้เครื่องมือภายนอก! อาจไม่ใช่แนวคิดที่ดีนัก"
+}

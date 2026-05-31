@@ -1,0 +1,23 @@
+{
+  "fastload.screen.buildingTerrain.building": "กำลังสร้างชั้นข้อมูลที่มองเห็น",
+  "fastload.screen.buildingTerrain.preparing": "กำลังเตรียมชั้นข้อมูลทั้งหมด",
+  "fastload.buildingTerrain.starting": "กำลังเริ่มต้นเซสชัน",
+  "fastload.screen.buildingTerrain.template": "สำเร็จแล้ว / เป้าหมาย",
+  "fastload.screen.config": "การตั้งค่า Fastload",
+  "fastload.button.debug": "โหมดดีบัก",
+  "fastload.button.debug.tooltip": "ต้องการให้แสดงข้อมูลดีบักในบันทึกหรือไม่?",
+  "fastload.button.instant_load": "โหลดทันที",
+  "fastload.button.instant_load.tooltip": "รู้สึกไม่อดทนรอ? ไม่ชอบหน้าจอโหลด? เปิดใช้งาน โหลดโลก แล้วคุณจะเสียใจเอง -_-",
+  "fastload.button.local_render_chunk_radius": "รัศมีเฉพาะที่",
+  "fastload.button.local_render_chunk_radius.tooltip": "รัศมีจำนวนชั้นข้อมูลที่จะแสดงผลในวงกลม สำหรับโหมดผู้เล่นคนเดียวของ Fastload",
+  "fastload.button.local_render_chunk_radius.min": "ปิดใช้งาน",
+  "fastload.button.local_render_chunk_radius.max": "สุดขีด",
+  "fastload.button.server_render_chunk_radius": "รัศมีเซิร์ฟเวอร์",
+  "fastload.button.server_render_chunk_radius.tooltip": "รัศมีจำนวนชั้นข้อมูลที่จะแสดงผลในวงกลม สำหรับโหมดเซิร์ฟเวอร์ของ Fastload",
+  "fastload.button.server_render_chunk_radius.min": "ปิดใช้งาน",
+  "fastload.button.server_render_chunk_radius.max": "สุดขีด",
+  "fastload.button.chunk_try_limit": "ขีดจำกัดการลองชั้นข้อมูล",
+  "fastload.button.chunk_try_limit.tooltip": "จำนวนครั้งสูงสุดที่อนุญาตให้นับชั้นข้อมูลซ้ำติดต่อกันก่อนยกเลิกการเรนเดอร์ล่วงหน้า",
+  "fastload.button.chunk_try_limit.min": "คอมพิวเตอร์ระดับสูง",
+  "fastload.button.chunk_try_limit.max": "ช้าที่สุด"
+}

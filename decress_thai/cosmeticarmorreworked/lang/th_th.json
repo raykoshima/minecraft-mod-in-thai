@@ -1,0 +1,7 @@
+{
+  "cos.key.opencosarmorinventory": "เปิดอินเวนทอรี่ชุดเกราะตกแต่ง",
+  "cos.gui.buttoncos": "ชุดเกราะตกแต่ง",
+  "cos.gui.buttonnormal": "ปกติ",
+  "cos.command.clearcosarmor.success.single": "นำสิ่งของออก %s ชิ้นจากอินเวนทอรี่ชุดเกราะตกแต่งของผู้เล่น %s เรียบร้อยแล้ว",
+  "cos.command.clearcosarmor.success.multiple": "นำสิ่งของออก %s ชิ้นจากอินเวนทอรี่ชุดเกราะตกแต่งของผู้เล่นจำนวน %s คนเรียบร้อยแล้ว"
+}

@@ -1,0 +1,6 @@
+{
+  "item.deceased_expansion.pity_slip": "บัตรแห่งโชคร้าย",
+  "item.deceased_expansion.pity_slip.desc": "โชคชะตาไม่เข้าข้าง",
+  "item.deceased_expansion.pity_slip.desc.use": "ใช้เพื่อรับเงินจำนวนน้อยนิด",
+  "item.deceased_expansion.pity_slip.use.fail": "ไม่สามารถเพิ่มเงินในอินเวนทอรี่ได้ กำลังทิ้ง"
+}

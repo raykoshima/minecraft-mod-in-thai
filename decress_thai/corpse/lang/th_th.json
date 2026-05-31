@@ -1,0 +1,22 @@
+{
+  "entity.corpse.corpse": "ศพ",
+  "entity.corpse.corpse_of": "ศพของ %s",
+  "button.corpse.previous": "ก่อนหน้า",
+  "button.corpse.next": "ถัดไป",
+  "gui.corpse.page": "%s of %s",
+  "gui.corpse.death_history.title": "ประวัติการเสียชีวิตของผู้เล่น",
+  "gui.corpse.death_history.name": "ชื่อ",
+  "gui.corpse.death_history.date_format": "yyyy/MM/dd HH:mm:ss",
+  "gui.corpse.death_history.dimension": "มิติ",
+  "gui.corpse.death_history.location": "ตำแหน่ง",
+  "button.corpse.show_items": "ไอเทม",
+  "key.corpse.death_history": "เปิดประวัติการเสียชีวิตของผู้เล่น",
+  "message.corpse.no_death_history": "ไม่มีประวัติการเสียชีวิตของผู้เล่น",
+  "chat.corpse.teleport_death_location": "เคลื่อนย้ายไปยังตำแหน่งที่เสียชีวิต %s",
+  "tooltip.corpse.teleport": "เคลื่อนย้าย",
+  "tooltip.corpse.death_date": "เสียชีวิตเมื่อ %s",
+  "tooltip.corpse.item_count": "บรรจุ %s ชุด",
+  "button.corpse.transfer_items": "โอนย้ายไอเทม",
+  "button.corpse.additional_items": "ไอเทมเพิ่มเติม",
+  "config.jade.plugin_corpse.corpse": "ศพ"
+}

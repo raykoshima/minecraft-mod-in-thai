@@ -1,0 +1,23 @@
+{
+  "block.doapi.standard": "ป้ายแบนเนอร์นักสำรวจ",
+  "block.doapi.wall_standard": "ป้ายแบนเนอร์นักสำรวจบนผนัง",
+  "sound.doapi.cabinet_close": "ปิดตู้เก็บของ",
+  "sound.doapi.cabinet_open": "เปิดตู้เก็บของ",
+  "sound.doapi.drawer_close": "ปิดลิ้นชัก",
+  "sound.doapi.drawer_open": "เปิดลิ้นชัก",
+  "sound.doapi.cake_cut": "ตัดเค้ก",
+  "sound.doapi.typewriter": "พิมพ์ดีด",
+  "sound.doapi.dinner_bell": "ตีระฆังอาหาร",
+  "sound.doapi.brewstation_ambient": "เสียงสถานีต้มกลั่น",
+  "sound.doapi.brewstation_oven": "เสียงเตาอบแตกระแหง",
+  "sound.doapi.brewstation_timer": "เสียงนาฬิกาจับเวลา",
+  "sound.doapi.brewstation_kettle": "เสียงฟองเดือดปะทุ",
+  "sound.doapi.brewstation_whistle": "เสียงนกหวีดหวือ",
+  "sound.doapi.breath": "หายใจ",
+  "sound.doapi.beer_elemental_death": "เสียงมอบเครื่องดื่มตาย",
+  "sound.doapi.beer_elemental_ambient": "เสียงรอบข้างมอบเครื่องดื่ม",
+  "sound.doapi.beer_elemental_hurt": "เสียงมอบเครื่องดื่มได้รับบาดเจ็บ",
+  "sound.doapi.beer_elemental_attack": "เสียงมอบเครื่องดื่มโจมตี",
+  "sound.doapi.timer_ticking": "เสียงนาฬิกาจับเวลา",
+  "pack.source.builtinMod": "ในตัว: %s"
+}

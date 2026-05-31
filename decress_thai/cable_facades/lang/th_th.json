@@ -1,0 +1,22 @@
+{
+  "item.cable_facades.facade_wrench": "ประแจหน้ากาก",
+  "cable_facades.tooltip.toggle_transparency": "คลิกขวาเพื่อเปิด/ปิดการโปร่งใสของหน้ากาก",
+  "cable_facades.tooltip.current_state": "สถานะปัจจุบัน: ",
+  "cable_facades.tooltip.enabled": "เปิดใช้งาน",
+  "cable_facades.tooltip.disabled": "ปิดใช้งาน",
+  "cable_facades.message.transparency_enabled": "การโปร่งใสของหน้ากากขณะนี้ ",
+  "cable_facades.message.shaders_warning": "⚠ ",
+  "cable_facades.message.shaders_detected": "ตรวจพบเชดเดอร์: ",
+  "cable_facades.message.transparency_may_not_work": "การโปร่งใสของหน้ากากอาจทำงานไม่ถูกต้อง",
+  "cable_facades.message.directional_facade_update": "Cable Facades 2.0 เพิ่มหน้ากากแบบมีทิศทาง ข้อความนี้แสดงเพียงครั้งเดียว ลองตรวจสอบดู",
+  "cable_facades.facade.name_prefix": "หน้ากาก - ",
+  "cable_facades.facade.empty": "หน้ากาก - ว่างเปล่า",
+  "cable_facades.directional_facade.name_prefix": "หน้ากากมีทิศทาง - ",
+  "cable_facades.directional_facade.empty": "หน้ากากมีทิศทาง - ว่างเปล่า",
+  "item.cable_facades.directional_facade": "หน้ากากมีทิศทาง",
+  "cable_facades.creative_tab": "Cable Facades",
+  "cable_facades.error.cannot_facade_itself": "ไม่สามารถติดตั้งหน้ากากบล็อกด้วยตัวมันเองได้",
+  "cable_facades.error.block_disabled": "บล็อกนี้ไม่สามารถใช้เป็นฝาครอบได้ (ปิดใช้งานโดยการตั้งค่า)",
+  "cable_facades.jei.facade_any_block": "หน้ากาก - บล็อกใดก็ได้",
+  "cable_facades.jei.any_block": "บล็อกใดก็ได้"
+}

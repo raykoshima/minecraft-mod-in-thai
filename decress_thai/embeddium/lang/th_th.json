@@ -1,0 +1,9 @@
+{
+  "embeddium.conflicting_mod": "Embeddium ตรวจพบว่ามีม็อดที่ทราบว่าก่อให้เกิดปัญหาการเรนเดอร์หรือทำให้เกมล่ม ขอแนะนำให้ถอนการติดตั้งม็อดเหล่านั้น โปรดดูรายการด้านล่าง",
+  "embeddium.conflicting_mod_list": "[{2}]",
+  "embeddium.search_bar_empty": "ค้นหาตัวเลือก...",
+  "embeddium.options.added_by_mod_string": "เพิ่มโดยม็อด: %s",
+  "embeddium.options.fullscreen.resolution.tooltip": "ควบคุมความละเอียดของเกมในโหมดเต็มหน้าจอ",
+  "embeddium.options.use_quad_normals_for_lighting.name": "ใช้การแรเงาควอดที่แม่นยำ",
+  "embeddium.options.use_quad_normals_for_lighting.tooltip": "เมื่อเปิดใช้งาน Embeddium จะประมวลผลการแรเงาบนพื้นผิวบล็อกที่ไม่ใช่วานิลลาตามทิศทางที่พื้นผิวหันจริง ไม่ใช่ทิศทางตามแกน ซึ่งสามารถปรับปรุงคุณภาพแสงได้เมื่อปิดใช้งานไปป์ไลน์แสงทดลองของ Forge (แนะนำสำหรับประสิทธิภาพสูงสุด)\n\nจะไม่มีผลใดๆ หากเปิดใช้งานไปป์ไลน์แสงทดลอง"
+}

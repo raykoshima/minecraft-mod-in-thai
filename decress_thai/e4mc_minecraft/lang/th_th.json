@@ -1,0 +1,9 @@
+{
+  "text.e4mc_minecraft.domainAssigned": "เกมภายในเครื่องถูกเปิดให้บริการบนโดเมน [%s]",
+  "text.e4mc_minecraft.closeServer": "เกมภายในเครื่องไม่ได้เปิดให้บริการสาธารณะอีกต่อไป",
+  "text.e4mc_minecraft.serverAlreadyClosed": "เกมภายในเครื่องไม่ได้เปิดให้บริการสาธารณะ",
+  "text.e4mc_minecraft.clickToStop": " (คลิกที่นี่เพื่อหยุด)",
+  "text.e4mc_minecraft.error": "เกิดข้อผิดพลาดใน e4mc",
+  "text.e4mc_minecraft.doctor.start": "กำลังประมวลผลข้อมูลการแก้ไขปัญหา กรุณารอสักครู่",
+  "text.e4mc_minecraft.poisonpill.badurl": "e4mc ถูกดาวน์โหลดจากแหล่งที่มาที่ไม่รู้จัก สำเนา e4mc นี้อาจล้าสมัยหรือถูกดัดแปลง"
+}

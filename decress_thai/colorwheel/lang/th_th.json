@@ -1,0 +1,23 @@
+{
+  "colorwheel.fallback_mode": "โหมดสำรอง",
+  "colorwheel.fallback_mode.enable": "เปิดใช้งานโหมดสำรอง",
+  "colorwheel.alert.ask_disable": "ปิดใช้งานการแจ้งเตือนนี้",
+  "colorwheel.alert.incompatible_pack": "ชุดเชเดอร์ %1$s ไม่รองรับการทำงาน",
+  "colorwheel.alert.incompatible_pack.patch_available": "กรุณาเลือก %1$s ในเมนูชุดเชเดอร์แทน",
+  "colorwheel.alert.incompatible_pack.ask_fallback_mode": "คุณสามารถร้องขอการรองรับ Colorwheel ไปยังผู้พัฒนาชุดเชเดอร์ได้ นอกจากนี้ยังสามารถเปิดใช้งาน %1$s เพื่อรองรับอัตโนมัติอย่างสมบูรณ์ อย่างไรก็ตามจะเกิดปัญหาด้านกราฟิก และจะไม่ให้การสนับสนุนอย่างครอบคลุม",
+  "colorwheel.alert.incompatible_pack.disable": "ปิดใช้งานการแจ้งเตือนชุดเชเดอร์ที่ไม่รองรับ",
+  "colorwheel.alert.broken_pack": "ชุดเชเดอร์ปัจจุบันมีเชเดอร์ที่เสียหาย คาดว่าจะเกิดปัญหาด้านกราฟิก",
+  "colorwheel.alert.broken_pack.disable": "ปิดใช้งานการแจ้งเตือนชุดเชเดอร์ที่เสียหาย",
+  "command.colorwheel.alert_incompatible_pack.get.on": "การแจ้งเตือนชุดเชเดอร์ที่ไม่รองรับกำลังเปิดใช้งานอยู่",
+  "command.colorwheel.alert_incompatible_pack.get.off": "การแจ้งเตือนชุดเชเดอร์ที่ไม่รองรับถูกปิดใช้งานอยู่",
+  "command.colorwheel.alert_incompatible_pack.set.on": "เปิดใช้งานการแจ้งเตือนชุดเชเดอร์ที่ไม่รองรับแล้ว",
+  "command.colorwheel.alert_incompatible_pack.set.off": "ปิดใช้งานการแจ้งเตือนชุดเชเดอร์ที่ไม่รองรับแล้ว",
+  "command.colorwheel.alert_broken_pack.get.on": "การแจ้งเตือนชุดเชเดอร์ที่เสียหายกำลังเปิดใช้งานอยู่",
+  "command.colorwheel.alert_broken_pack.get.off": "การแจ้งเตือนชุดเชเดอร์ที่เสียหายถูกปิดใช้งานอยู่",
+  "command.colorwheel.alert_broken_pack.set.on": "เปิดใช้งานการแจ้งเตือนชุดเชเดอร์ที่เสียหายแล้ว",
+  "command.colorwheel.alert_broken_pack.set.off": "ปิดใช้งานการแจ้งเตือนชุดเชเดอร์ที่เสียหายแล้ว",
+  "command.colorwheel.fallback_mode.get.on": "โหมดสำรองกำลังเปิดใช้งานอยู่",
+  "command.colorwheel.fallback_mode.get.off": "โหมดสำรองถูกปิดใช้งานอยู่",
+  "command.colorwheel.fallback_mode.set.on": "เปิดใช้งานโหมดสำรองแล้ว ระวังผลที่ไม่คาดเดาได้ !",
+  "command.colorwheel.fallback_mode.set.off": "ปิดใช้งานโหมดสำรองแล้ว"
+}
