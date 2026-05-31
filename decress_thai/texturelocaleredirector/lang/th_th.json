@@ -1,4 +1,4 @@
 {
-  "fml.menu.mods.info.description.texturelocaleredirector": "By extending the vanilla resource loading mechanism, it provides native multi-language texture support for resource packs, enabling localization of texture assets.",
-  "modmenu.descriptionTranslation.texturelocaleredirector": "By extending the vanilla resource loading mechanism, it provides native multi-language texture support for resource packs, enabling localization of texture assets."
+  "fml.menu.mods.info.description.texturelocaleredirector": "ด้วยการขยายกลไกโหลดทรัพยากรแบบวานิลลา ม็อดนี้มอบการสนับสนุนเท็กซ์เจอร์หลายภาษาแบบเนทีฟสำหรับรีซอร์สแพ็ก ทำให้สามารถแปลทรัพยากรเท็กซ์เจอร์ให้เข้ากับภาษาได้",
+  "modmenu.descriptionTranslation.texturelocaleredirector": "ด้วยการขยายกลไกโหลดทรัพยากรแบบวานิลลา ม็อดนี้มอบการสนับสนุนเท็กซ์เจอร์หลายภาษาแบบเนทีฟสำหรับรีซอร์สแพ็ก ทำให้สามารถแปลทรัพยากรเท็กซ์เจอร์ให้เข้ากับภาษาได้"
 }

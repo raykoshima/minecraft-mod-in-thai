@@ -1,12 +1,12 @@
 {
-  "key.toggleLiquids": "Toggle Liquid View",
-  "key.toggleVisible": "Visibility Toggle",
+  "key.toggleLiquids": "สลับมุมมองของเหลว",
+  "key.toggleVisible": "สลับการมองเห็น",
   "key.categories.theoneprobe": "The One Probe",
   "item.theoneprobe.probe": "The One Probe",
-  "item.theoneprobe.probe_goggles": "The One Probe (Bauble)",
-  "item.theoneprobe.diamond_helmet_probe": "Diamond Helmet with Probe",
-  "item.theoneprobe.gold_helmet_probe": "Golden Helmet with Probe",
-  "item.theoneprobe.iron_helmet_probe": "Iron Helmet with Probe",
-  "item.theoneprobe.creativeprobe": "The Creative Probe",
-  "item.theoneprobe.probenote": "The One Probe Read Me"
+  "item.theoneprobe.probe_goggles": "The One Probe (เครื่องประดับ)",
+  "item.theoneprobe.diamond_helmet_probe": "หมวกเพชรพร้อมโพรบ",
+  "item.theoneprobe.gold_helmet_probe": "หมวกทองพร้อมโพรบ",
+  "item.theoneprobe.iron_helmet_probe": "หมวกเหล็กพร้อมโพรบ",
+  "item.theoneprobe.creativeprobe": "โพรบโหมดสร้างสรรค์",
+  "item.theoneprobe.probenote": "คู่มืออ่านก่อนใช้ The One Probe"
 }

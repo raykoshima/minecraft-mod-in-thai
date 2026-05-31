@@ -3,7 +3,7 @@
   "entity.corpse.corpse_of": "ศพของ %s",
   "button.corpse.previous": "ก่อนหน้า",
   "button.corpse.next": "ถัดไป",
-  "gui.corpse.page": "%s of %s",
+  "gui.corpse.page": "%s จาก %s",
   "gui.corpse.death_history.title": "ประวัติการเสียชีวิตของผู้เล่น",
   "gui.corpse.death_history.name": "ชื่อ",
   "gui.corpse.death_history.date_format": "yyyy/MM/dd HH:mm:ss",

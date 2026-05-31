@@ -1,9 +1,9 @@
 {
   "itemGroup.rsrequestify": "RS: Requestify",
-  "block.rsrequestify.requester": "Requester",
-  "button.refinedstoragerequestify:requester.save": "Save",
-  "tooltip.refinedstoragerequestify:requester.missing": "Missing ingredients",
-  "block.rsrequestify.crafting_emitter": "Crafting Emitter",
-  "block.rsrequestify.crafting_emitter.tooltip": "Emits a Redstone Signal when any item/fluid in the filter is being crafted.",
-  "block.rsrequestify.requester.tooltip": "Keeps the filtered item/fluid in stock with the desired amount."
+  "block.rsrequestify.requester": "เครื่องร้องขอ",
+  "button.refinedstoragerequestify:requester.save": "บันทึก",
+  "tooltip.refinedstoragerequestify:requester.missing": "วัตถุดิบไม่ครบ",
+  "block.rsrequestify.crafting_emitter": "เครื่องส่งสัญญาณการคราฟต์",
+  "block.rsrequestify.crafting_emitter.tooltip": "ส่งสัญญาณเรดสโตนเมื่อไอเทมหรือของเหลวใด ๆ ในตัวกรองกำลังถูกคราฟต์",
+  "block.rsrequestify.requester.tooltip": "รักษาไอเทมหรือของเหลวที่กรองไว้ให้คงอยู่ในคลังตามจำนวนที่กำหนด"
 }

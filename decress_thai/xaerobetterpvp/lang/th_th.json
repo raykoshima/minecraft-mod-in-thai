@@ -69,12 +69,12 @@
   "gui.xaero_entity_tooltip_settings": "ตั้งค่าเครื่องมือขั้นสูง",
   "gui.xaero_item_tooltip_min_lines": "บรรทัดขั้นต่ำ",
   "gui.xaero_item_tooltip_time": "แสดงเมื่อ",
-  "gui.xaero_potion_effects_blink": "Blink When Runs Out",
-  "gui.xaero_armour_main_hand": "Main Hand Item",
-  "gui.xaero_armour_off_hand": "Off-Hand Item",
+  "gui.xaero_potion_effects_blink": "กะพริบเมื่อใกล้หมด",
+  "gui.xaero_armour_main_hand": "ไอเทมมือหลัก",
+  "gui.xaero_armour_off_hand": "ไอเทมมือรอง",
   "gui.xaero_no_durability": "None",
-  "gui.xaero_held_centered_position": "Held Items When Centered",
-  "gui.xaero_held_centered_position_screen_edges": "Edges",
-  "gui.xaero_held_centered_position_hotbar": "Hotbar",
-  "gui.xaero_better_pvp_server_profiles": "Better PVP Server Settings"
+  "gui.xaero_held_centered_position": "ไอเทมที่ถือเมื่ออยู่กึ่งกลาง",
+  "gui.xaero_held_centered_position_screen_edges": "ขอบจอ",
+  "gui.xaero_held_centered_position_hotbar": "แถบลัด",
+  "gui.xaero_better_pvp_server_profiles": "การตั้งค่าเซิร์ฟเวอร์ Better PVP"
 }

@@ -1,7 +1,7 @@
 {
-  "enchantment.shield_overhaul.vigor": "Vigor",
-  "enchantment.shield_overhaul.vigor.desc": "Shield-bash deals additional knockback, scaling with enchantment level.",
-  "effect.shield_overhaul.stun": "Stunned",
-  "effect.shield_overhaul.stun_immunity": "Stun Immunity",
-  "effect.shield_overhaul.stun.description": "Target is unable to move, use items or attack."
+  "enchantment.shield_overhaul.vigor": "พลังฮึด",
+  "enchantment.shield_overhaul.vigor.desc": "การกระแทกด้วยโล่จะทำให้เกิดแรงผลักถอยเพิ่มเติม โดยเพิ่มตามระดับการเสก",
+  "effect.shield_overhaul.stun": "มึนงง",
+  "effect.shield_overhaul.stun_immunity": "ภูมิคุ้มกันมึนงง",
+  "effect.shield_overhaul.stun.description": "เป้าหมายไม่สามารถเคลื่อนที่ ใช้ไอเทม หรือโจมตีได้"
 }

@@ -1,9 +1,9 @@
 {
   "itemGroup.Simple Shops": "Simple Shops",
-  "item.simpleshops.green_stockbar": "Green Stock Viewer",
-  "item.simpleshops.red_stockbar": "Red Stock Viewer",
-  "item.simpleshops.wooden_stockbar": "Wooden Stock Viewer",
-  "item.simpleshops.quartz_stockbar": "Quartz Stock Viewer",
-  "block.simpleshops.simple_shop": "Simple Shop",
-  "block.simpleshops.creative_simple_shop": "Creative Simple Shop"
+  "item.simpleshops.green_stockbar": "เครื่องดูสต็อกสีเขียว",
+  "item.simpleshops.red_stockbar": "เครื่องดูสต็อกสีแดง",
+  "item.simpleshops.wooden_stockbar": "เครื่องดูสต็อกไม้",
+  "item.simpleshops.quartz_stockbar": "เครื่องดูสต็อกควอตซ์",
+  "block.simpleshops.simple_shop": "ร้านค้าเรียบง่าย",
+  "block.simpleshops.creative_simple_shop": "ร้านค้าเรียบง่ายโหมดสร้างสรรค์"
 }

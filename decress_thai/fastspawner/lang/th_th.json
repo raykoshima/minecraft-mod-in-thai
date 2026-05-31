@@ -1,6 +1,6 @@
 {
-  "fastspawner.particle.name": "Spawner Particle",
-  "fastspawner.particle.tooltip": "Modify this to control the rendering percentage of the spawners' Fire & Smoke particle. Generally this is not very important unless there are many spawners around you.",
-  "fastspawner.shift.name": "Shift To Show Spawner Internal Entity",
-  "fastspawner.shift.tooltip": "If true, entities inside spawners will be rendered when player holds Shift. If false, they will never be rendered anymore."
+  "fastspawner.particle.name": "อนุภาคของบล็อกสปอน",
+  "fastspawner.particle.tooltip": "ปรับค่านี้เพื่อควบคุมเปอร์เซ็นต์การเรนเดอร์อนุภาคไฟและควันของบล็อกสปอน โดยทั่วไปไม่สำคัญมากนัก เว้นแต่มีบล็อกสปอนจำนวนมากรอบตัวคุณ",
+  "fastspawner.shift.name": "กด Shift เพื่อแสดงเอนทิตีภายในบล็อกสปอน",
+  "fastspawner.shift.tooltip": "หากเปิดใช้งาน เอนทิตีภายในบล็อกสปอนจะถูกเรนเดอร์เมื่อผู้เล่นกด Shift หากปิดใช้งาน จะไม่ถูกเรนเดอร์อีกต่อไป"
 }

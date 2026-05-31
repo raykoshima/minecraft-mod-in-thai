@@ -1,4 +1,4 @@
 {
-  "zeta.misc.mod_disabled": "Disabled. Install %s to enable.",
+  "zeta.misc.mod_disabled": "ปิดใช้งาน ติดตั้ง %s เพื่อเปิดใช้งาน",
   "zeta.jei.hint_preamble": "[Zeta]\n"
 }

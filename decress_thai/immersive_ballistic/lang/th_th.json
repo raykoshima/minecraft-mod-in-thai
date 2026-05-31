@@ -1,7 +1,7 @@
 {
-  "command.immersive_ballistic.help.header": "§6[Immersive Ballistic]§r Available commands:",
-  "command.immersive_ballistic.help.reload": "§e%s§r (alias §e%s§r) - Reloads configuration and regenerates block tags.",
-  "command.immersive_ballistic.reload.start": "§b[Immersive Ballistic]§r §6⚙ Reloading configuration...§r",
-  "command.immersive_ballistic.reload.success": "§b[Immersive Ballistic]§r §a✓ Reload complete.§r\n§6Next:§r run §e/tacz reload§r (or restart game/server) to apply all changes.",
-  "command.immersive_ballistic.reload.error": "§b[Immersive Ballistic]§r §c✗ Error regenerating tags:§r %s"
+  "command.immersive_ballistic.help.header": "§6[Immersive Ballistic]§r คำสั่งที่ใช้งานได้:",
+  "command.immersive_ballistic.help.reload": "§e%s§r (นามแฝง §e%s§r) - โหลดการกำหนดค่าใหม่และสร้างแท็กบล็อกใหม่",
+  "command.immersive_ballistic.reload.start": "§b[Immersive Ballistic]§r §6⚙ กำลังโหลดการกำหนดค่าใหม่...§r",
+  "command.immersive_ballistic.reload.success": "§b[Immersive Ballistic]§r §a✓ โหลดใหม่เสร็จสิ้น§r\n§6ขั้นถัดไป:§r เรียกใช้ §e/tacz reload§r (หรือรีสตาร์ตเกม/เซิร์ฟเวอร์) เพื่อใช้การเปลี่ยนแปลงทั้งหมด",
+  "command.immersive_ballistic.reload.error": "§b[Immersive Ballistic]§r §c✗ เกิดข้อผิดพลาดระหว่างสร้างแท็กใหม่:§r %s"
 }

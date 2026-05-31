@@ -1,4 +1,4 @@
 {
-  "commands.polymorph.conflicts.starting": "Searching for recipe conflicts...",
-  "commands.polymorph.conflicts.success": "Found %d potential conflicts. Check logs/conflicts.log for more details."
+  "commands.polymorph.conflicts.starting": "กำลังค้นหาความขัดแย้งของสูตร...",
+  "commands.polymorph.conflicts.success": "พบความขัดแย้งที่อาจเกิดขึ้น %d รายการ ตรวจสอบ logs/conflicts.log เพื่อดูรายละเอียดเพิ่มเติม"
 }

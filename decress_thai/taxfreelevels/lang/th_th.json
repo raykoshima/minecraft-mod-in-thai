@@ -1,7 +1,7 @@
 {
   "text.autoconfig.taxfreelevels.title": "Tax Free Levels",
-  "text.autoconfig.taxfreelevels.option.levelBase": "Level Base",
-  "text.autoconfig.taxfreelevels.option.levelBase.@Tooltip": "The player level at which the cost flattening starts.\nThe lower the base, the higher the tax reduction.\n\n0 removes all tax.\n30 is a reasonable base if early game costs shouldn't change.\n\nNote that for the Enchanting Table, the base will\nnever go below the table's level requirement.",
-  "text.autoconfig.taxfreelevels.option.removeAnvilLimit": "Remove Anvil Limit",
-  "text.autoconfig.taxfreelevels.option.removeAnvilLimit.@Tooltip": "Removes the Anvil's cost limit of 40 and the\ncorresponding \"Too Expensive!\" message."
+  "text.autoconfig.taxfreelevels.option.levelBase": "ฐานระดับ",
+  "text.autoconfig.taxfreelevels.option.levelBase.@Tooltip": "ระดับผู้เล่นที่เริ่มปรับต้นทุนให้คงที่\nฐานยิ่งต่ำ การลดภาษียิ่งสูง\n\n0 จะลบภาษีทั้งหมด\n30 เป็นฐานที่เหมาะสม หากไม่ต้องการเปลี่ยนต้นทุนช่วงต้นเกม\n\nหมายเหตุ: สำหรับโต๊ะเสก ฐานจะไม่มีวันต่ำกว่า\nข้อกำหนดระดับของโต๊ะ",
+  "text.autoconfig.taxfreelevels.option.removeAnvilLimit": "ลบขีดจำกัดทั่ง",
+  "text.autoconfig.taxfreelevels.option.removeAnvilLimit.@Tooltip": "ลบขีดจำกัดต้นทุนของทั่งที่ 40 และ\nข้อความ \"แพงเกินไป!\" ที่เกี่ยวข้อง"
 }

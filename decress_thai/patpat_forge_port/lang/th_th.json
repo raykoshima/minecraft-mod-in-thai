@@ -1,7 +1,7 @@
 {
-  "key.patpat_forge_port.pat": "Pat",
+  "key.patpat_forge_port.pat": "ลูบ",
   "key.categories.patpat_forge_port": "PatPat",
-  "message.patpat_forge_port.no_target": "Look at an entity to pat it!",
-  "message.patpat_forge_port.patted": "You patted %s!",
-  "message.patpat_forge_port.was_patted": "You were patted by %s!"
+  "message.patpat_forge_port.no_target": "มองไปยังเอนทิตีเพื่อทำการลูบ!",
+  "message.patpat_forge_port.patted": "คุณลูบ %s แล้ว!",
+  "message.patpat_forge_port.was_patted": "คุณถูก %s ลูบ!"
 }
