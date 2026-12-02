@@ -1,0 +1,10 @@
+{
+  "text.e4mc_minecraft.domainAssigned": "เกมภายในเครื่องถูกโฮสต์บนโดเมน [%s]",
+  "text.e4mc_minecraft.closeServer": "เกมภายในเครื่องไม่ได้เปิดโฮสต์สู่สาธารณะอีกต่อไป",
+  "text.e4mc_minecraft.serverAlreadyClosed": "เกมภายในเครื่องไม่ได้เปิดโฮสต์สู่สาธารณะ",
+  "text.e4mc_minecraft.clickToStop": " (คลิกที่นี่เพื่อหยุดการดำเนินการ)",
+  "text.e4mc_minecraft.error": "เกิดข้อผิดพลาดในระบบ e4mc",
+  "text.e4mc_minecraft.doctor.start": "กำลังสร้างข้อมูลสำหรับการตรวจสอบและแก้ไขปัญหา โปรดรอสักครู่",
+  "text.e4mc_minecraft.poisonpill.badurl": "e4mc ถูกดาวน์โหลดจากแหล่งที่ไม่ทราบที่มา สำเนา e4mc นี้อาจล้าสมัยหรือถูกดัดแปลง",
+  "text.e4mc_minecraft.hiddenDomain": "ซ่อนอยู่ คลิกเพื่อคัดลอก"
+}

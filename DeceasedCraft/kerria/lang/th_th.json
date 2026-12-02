@@ -1,0 +1,16 @@
+{
+  "kerria.enabled": "เปิดใช้งาน",
+  "kerria.enabled.tooltip": "เปิดหรือปิดการทำงานของ Kerria",
+  "kerria.fastUpload": "การอัปโหลดเท็กซ์เจอร์แบบเร็ว",
+  "kerria.fastUpload.tooltip": "ปรับปรุงประสิทธิภาพการอัปโหลดเท็กซ์เจอร์จาก CPU -> GPU ด้วยบัฟเฟอร์แบบแมปถาวรและพิกเซลบัฟเฟอร์ออบเจ็กต์\n\nต้องรองรับ OpenGL 4.5 หรือ ARB_direct_state_access และ ARB_buffer_storage",
+  "kerria.fastLightTextureUpload": "การอัปโหลดเท็กซ์เจอร์แสงแบบเร็ว",
+  "kerria.fastLightTextureUpload.tooltip": "เมื่อเปิดใช้งาน ระบบจะดำเนินการปรับปรุงการอัปโหลดเท็กซ์เจอร์แบบเร็วกับเท็กซ์เจอร์แสง",
+  "kerria.cache": "แคชเท็กซ์เจอร์แอนิเมชัน",
+  "kerria.cache.tooltip": "แคชเท็กซ์เจอร์ที่อัปโหลดแล้วเพื่อลดการอัปโหลดจาก CPU -> GPU และถ่ายโอนเท็กซ์เจอร์ย่อยระหว่างหน่วยความจำ GPU โดยตรง\n\nต้องรองรับ OpenGL 4.5 หรือ ARB_direct_state_access, ARB_copy_image และ ARB_texture_storage",
+  "kerria.bufferSize": "ขนาดบัฟเฟอร์",
+  "kerria.bufferSize.tooltip": "กำหนดขนาดของบัฟเฟอร์แบบแมปถาวร หน่วยเป็น KB",
+  "kerria.minCacheSize": "ขนาดแคชขั้นต่ำ",
+  "kerria.minCacheSize.tooltip": "กำหนดขนาดแคชเริ่มต้นสำหรับเท็กซ์เจอร์แอนิเมชัน",
+  "kerria.maxCacheSize": "ขนาดแคชสูงสุด",
+  "kerria.maxCacheSize.tooltip": "กำหนดขนาดแคชสูงสุดสำหรับเท็กซ์เจอร์แอนิเมชัน"
+}

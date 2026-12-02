@@ -1,0 +1,23 @@
+{
+  "block.doapi.standard": "ธงผู้พิชิตสมบูรณ์",
+  "block.doapi.wall_standard": "ธงติดผนังผู้พิชิตสมบูรณ์",
+  "sound.doapi.cabinet_close": "การปิดตู้",
+  "sound.doapi.cabinet_open": "การเปิดตู้",
+  "sound.doapi.drawer_close": "การปิดลิ้นชัก",
+  "sound.doapi.drawer_open": "การเปิดลิ้นชัก",
+  "sound.doapi.cake_cut": "การตัดเค้ก",
+  "sound.doapi.typewriter": "การพิมพ์เครื่องพิมพ์ดีด",
+  "sound.doapi.dinner_bell": "การตีระฆังเรียกอาหารเย็น",
+  "sound.doapi.brewstation_ambient": "เสียงครวญของสถานีต้ม",
+  "sound.doapi.brewstation_oven": "เสียงเตาอบเปรี๊ยะ",
+  "sound.doapi.brewstation_timer": "เสียงตัวจับเวลาเดิน",
+  "sound.doapi.brewstation_kettle": "เสียงฟองอากาศแตก",
+  "sound.doapi.brewstation_whistle": "เสียงนกหวีดดัง",
+  "sound.doapi.breath": "เสียงหายใจ",
+  "sound.doapi.beer_elemental_death": "บูซถูกสังหาร",
+  "sound.doapi.beer_elemental_ambient": "เสียงแวดล้อมของบูซ",
+  "sound.doapi.beer_elemental_hurt": "บูซได้รับบาดเจ็บ",
+  "sound.doapi.beer_elemental_attack": "บูซโจมตี",
+  "sound.doapi.timer_ticking": "เสียงตัวจับเวลาเดิน",
+  "pack.source.builtinMod": "ในตัว: %s"
+}

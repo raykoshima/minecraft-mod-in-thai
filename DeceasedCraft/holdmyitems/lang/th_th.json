@@ -1,0 +1,17 @@
+{
+  "holdmyitems.configuration.animations": "แอนิเมชัน",
+  "holdmyitems.configuration.positions": "ตำแหน่ง",
+  "holdmyitems.configuration.misc": "เบ็ดเตล็ด",
+  "holdmyitems.configuration.modRenderExclusions": "รายการยกเว้นการเรนเดอร์ของม็อด",
+  "holdmyitems.configuration.animationSpeed": "ความเร็วแอนิเมชัน",
+  "holdmyitems.configuration.enableSwimmingAnimation": "แอนิเมชันการว่ายน้ำ",
+  "holdmyitems.configuration.swingSpeed": "ความเร็วการสวิง",
+  "holdmyitems.configuration.enableClimbAndCrawlAnimation": "แอนิเมชันการปีนและการคลาน",
+  "holdmyitems.configuration.enablePunchingAnimation": "แอนิเมชันการต่อย",
+  "holdmyitems.configuration.viewmodelXOffset": "ค่าชดเชยแกน X ของวิวโมเดล",
+  "holdmyitems.configuration.viewmodelYOffset": "ค่าชดเชยแกน Y ของวิวโมเดล",
+  "holdmyitems.configuration.viewmodelZOffset": "ค่าชดเชยแกน Z ของวิวโมเดล",
+  "holdmyitems.configuration.mb3DCompat": "ความเข้ากันได้กับ MB3D",
+  "holdmyitems.configuration.modsThatHandleTheirOwnRendering": "ม็อดที่ใช้การเรนเดอร์แบบกำหนดเอง",
+  "holdmyitems.configuration.disabledItems": "รายการยกเว้นการเรนเดอร์ไอเทม"
+}

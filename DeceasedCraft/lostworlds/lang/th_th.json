@@ -1,0 +1,17 @@
+{
+  "createWorld.customize.lostworlds.title": "การตั้งค่า Lost Worlds",
+  "createWorld.customize.lostworlds.caves.description": "ปฏิบัติภารกิจในโลกที่เต็มไปด้วยถ้ำ เมื่อใช้ร่วมกับ Lost Cities คุณสามารถให้ถ้ำเหล่านี้เต็มไปด้วยเมืองได้ ใช้โปรไฟล์ 'cavern' ของ Lost Cities",
+  "createWorld.customize.lostworlds.caves": "ถ้ำ",
+  "createWorld.customize.lostworlds.islands.description": "ปฏิบัติภารกิจในโลกที่เต็มไปด้วยเกาะ เมื่อใช้ร่วมกับ Lost Cities คุณสามารถให้เกาะเหล่านี้มีเมืองตั้งอยู่ได้ โดยใช้โปรไฟล์ 'floating'",
+  "createWorld.customize.lostworlds.islands": "เกาะ",
+  "createWorld.customize.lostworlds.spheres.description": "ปฏิบัติภารกิจในโลกว่างเปล่าที่เต็มไปด้วยทรงกลม เมื่อใช้ร่วมกับ Lost Cities คุณสามารถให้ความว่างเปล่านี้มีทรงกลมที่บรรจุเมืองอยู่ภายในได้ ใช้ร่วมกับโปรไฟล์ 'space' ของ Lost Cities",
+  "createWorld.customize.lostworlds.spheres": "ทรงกลม",
+  "createWorld.customize.lostworlds.normal.description": "นี่คือโลกปกติ เว้นแต่จะอนุญาตให้คุณปฏิบัติภารกิจในดินแดนรกร้างหากเลือกประเภทโลก 'Wastes' ใช้ร่วมกับโปรไฟล์ 'biosphere' ของ Lost Cities",
+  "createWorld.customize.lostworlds.normal": "ปกติ",
+  "createWorld.customize.lostworlds.atlantis.description": "นี่คือโลกปกติ เว้นแต่ทุกพื้นที่จะถูกน้ำท่วม (ระดับน้ำทะเลที่ 90) ใช้ร่วมกับโปรไฟล์ 'atlantis' ของ Lost Cities",
+  "createWorld.customize.lostworlds.atlantis": "แอตแลนติส",
+  "createWorld.customize.lostworlds.cavespheres": "ทรงกลมถ้ำ",
+  "createWorld.customize.lostworlds.cavespheres.description": "ปฏิบัติภารกิจในโลกที่เต็มไปด้วยถ้ำและทรงกลม เมื่อใช้ร่วมกับ Lost Cities คุณสามารถให้ถ้ำเหล่านี้เต็มไปด้วยเมืองได้ ใช้โปรไฟล์ 'biosphere_caves' ของ Lost Cities",
+  "generator.lostworlds.lost_worlds": "Lost Worlds",
+  "generator.lostworlds.lost_worlds_wastes": "Lost Worlds (ดินแดนรกร้าง)"
+}

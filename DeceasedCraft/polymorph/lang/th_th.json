@@ -1,0 +1,4 @@
+{
+  "commands.polymorph.conflicts.starting": "กำลังดำเนินการตรวจสอบความขัดแย้งของสูตรคราฟต์...",
+  "commands.polymorph.conflicts.success": "พบความขัดแย้งที่อาจเกิดขึ้นจำนวน %d รายการ โปรดตรวจสอบ logs/conflicts.log เพื่อดูรายละเอียดเพิ่มเติม"
+}

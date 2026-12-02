@@ -1,0 +1,19 @@
+{
+  "gui.rsmixin.network_transmitter.dimension_blocked": "ปิดใช้งานการเชื่อมต่อข้ามมิติ",
+  "misc.rsmixin.wireless_dimension_lock": "ไอเทมไร้สายเชื่อมต่อกับ %s และไม่สามารถใช้งานที่นี่ได้",
+  "misc.rsmixin.rebornstorage.header": "ยังไม่ได้ประกอบเครื่องคราฟต์ - %s จาก %s ถึง %s",
+  "misc.rsmixin.rebornstorage.formed": "ประกอบเครื่องคราฟต์สำเร็จ - %s จาก %s ถึง %s",
+  "misc.rsmixin.rebornstorage.missing": "%s: ขาด %s ที่ %s",
+  "misc.rsmixin.rebornstorage.wrong": "%s: %s x %s ไม่ได้อยู่ในตำแหน่งที่ถูกต้องที่ %s",
+  "misc.rsmixin.rebornstorage.allowed": "%s - อนุญาต: %s",
+  "misc.rsmixin.rebornstorage.more": "...และอีก %s รายการ",
+  "misc.rsmixin.rebornstorage.actionbar": "ยังไม่ได้ประกอบเครื่องคราฟต์ - ต้องแก้ไข %s บล็อก",
+  "misc.rsmixin.rebornstorage.region.frame": "ขอบโครง",
+  "misc.rsmixin.rebornstorage.region.face": "ผิวด้านนอก",
+  "misc.rsmixin.rebornstorage.region.interior": "ภายใน",
+  "misc.rsmixin.rebornstorage.no_storage": "ไม่มีบล็อกจัดเก็บ!",
+  "misc.rsmixin.rebornstorage.no_storage_tip": "ติดตั้งบล็อกจัดเก็บภายในเครื่องคราฟต์เพื่อรับหน้าแพตเทิร์น",
+  "misc.rsmixin.rebornstorage.no_cpu": "ไม่มี CPU การคราฟต์ - จะไม่มีการดำเนินการใดๆ จนกว่าจะติดตั้ง",
+  "misc.rsmixin.rebornstorage.no_storage_hint": "ไม่มีบล็อกจัดเก็บ - เครื่องคราฟต์ไม่มีหน้าแพตเทิร์น",
+  "misc.rsmixin.rebornstorage.region.shell": "เปลือกนอก (ขอบและผิวด้านนอก)"
+}

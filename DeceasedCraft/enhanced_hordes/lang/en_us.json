@@ -1,0 +1,12 @@
+{
+  "gamerule.ironGolemRegenPower.description": "The level of regeneration effect that Iron Golems recieve when there is no danger.",
+  "effect.horde_hoard.thinking": "Thinking",
+  "gamerule.hordeStacking.description": "Hordes crawl up one another",
+  "gamerule.hordeMultiplying": "Horde Multiplying",
+  "gamerule.hordeSmashingPower": "Horde Smashing Power",
+  "gamerule.hordeSmashingPower.description": "The power of hordes. Reccomended values are 3 or 4. Smaller numbers are stronger than bigger numbers",
+  "effect.enhanced_hordes.thinking": "Thinking",
+  "gamerule.hordeMultiplying.description": "Horde mobs will dig up more mobs",
+  "gamerule.hordeStacking": "Horde Stacking",
+  "gamerule.ironGolemRegenPower": "Iron Golem Regeneration Level"
+}

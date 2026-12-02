@@ -1,0 +1,15 @@
+{
+  "durabilitytooltip.info.bar.durability_hint": "ความทนทาน:",
+  "durabilitytooltip.info.bar.bar_line": "[%s]",
+  "durabilitytooltip.info.bar.full_symbol": "█",
+  "durabilitytooltip.info.bar.empty_symbol": "▒",
+  "durabilitytooltip.info.numbers.durability_hint": "ความทนทาน: %s",
+  "durabilitytooltip.info.numbers.full_durability": "%d",
+  "durabilitytooltip.info.numbers.damaged": "%1$d / %2$d",
+  "durabilitytooltip.info.text.durability_hint": "ความทนทาน: %s",
+  "durabilitytooltip.info.text.full_durability": "สภาพสมบูรณ์",
+  "durabilitytooltip.info.text.damaged": "เสียหายเล็กน้อย",
+  "durabilitytooltip.info.text.severely_damaged": "เสียหายอย่างหนัก",
+  "durabilitytooltip.info.text.nearly_broken": "ใกล้ชำรุดสมบูรณ์",
+  "durabilitytooltip.info.text.broken": "ชำรุด"
+}

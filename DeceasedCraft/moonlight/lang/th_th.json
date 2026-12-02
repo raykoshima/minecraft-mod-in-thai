@@ -1,0 +1,12 @@
+{
+  "fluid.moonlight.generic_fluid": "ของเหลวไม่ทราบชื่อ",
+  "item.minecraft.potion_lingering": "โพชั่นตกค้าง",
+  "item.minecraft.potion_splash": "โพชั่นสาด",
+  "gui.moonlight.open_mod_page": "เปิดหน้า CurseForge ของ %s",
+  "tooltip.moonlight.media.partner_server": "ต้องการเซิร์ฟเวอร์หรือไม่? ดำเนินการติดตั้งได้ที่ %s",
+  "message.moonlight.anti_repost": "ตรวจพบว่าท่านอาจดาวน์โหลด %1$s จากเว็บไซต์อันตราย :( โปรดดาวน์โหลดเวอร์ชันที่ถูกต้อง %2$s",
+  "message.moonlight.anti_repost_link": "ที่นี่",
+  "wood_type.twilightforest.dark": "ไม้ดาร์กวูด",
+  "leaves_type.twilightforest.dark": "ใบดาร์กวูด",
+  "leaves_type.ulterlands.souldrained": "กลายเป็นหิน"
+}

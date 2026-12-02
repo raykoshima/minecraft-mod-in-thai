@@ -1,0 +1,9 @@
+{
+  "config.defaultoptions.title": "ตัวเลือกเริ่มต้น",
+  "config.defaultoptions.defaultDifficulty": "ระดับความยากเริ่มต้น",
+  "config.defaultoptions.defaultDifficulty.tooltip": "ระดับความยากเริ่มต้นที่ถูกเลือกสำหรับโลกที่สร้างขึ้นใหม่",
+  "config.defaultoptions.lockDifficulty": "ล็อกระดับความยาก",
+  "config.defaultoptions.lockDifficulty.tooltip": "ตั้งค่าเป็น true หากต้องการล็อกระดับความยากของโลกใหม่ให้คงที่ตามค่าเริ่มต้นที่กำหนด ผู้เล่นไม่สามารถปลดล็อกได้หากไม่ใช้เครื่องมือภายนอก! อาจไม่ใช่ความคิดที่ดีนัก ไม่แนะนำให้ใช้ แล้วเหตุใดจึงเพิ่มตัวเลือกนี้เข้ามา?",
+  "config.defaultoptions.defaultResourcePacks": "รีซอร์สแพ็กเริ่มต้น",
+  "config.defaultoptions.defaultResourcePacks.tooltip": "รหัส ID ของรีซอร์สแพ็กที่จะเปิดใช้งานโดยค่าเริ่มต้นในการเปิดเกมครั้งแรก"
+}

@@ -1,0 +1,17 @@
+{
+  "compressedengineering.jei.assembler_title": "เครื่องประกอบ (Assembler)",
+  "compressedengineering.jei.excavator_title": "แร่สายแร่ของเครื่องขุด (Excavator)",
+  "compressedengineering.jei.basefailchance": "โอกาสพื้นฐานในการได้ของเสีย: %s",
+  "compressedengineering.jei.basefailchance_nospoils": "โอกาสที่จะไม่ได้รับสิ่งใด: %s",
+  "compressedengineering.jei.outputchance": "โอกาส: %s",
+  "compressedengineering.jei.dimensions_list": "รหัสมิติที่อนุญาต:",
+  "compressedengineering.jei.spoils_guide": "เครื่องขุดอาจล้มเหลวในการผลิตผลลัพธ์ และผลิตของเสียแทน การตรวจสอบนี้ดำเนินการสองครั้ง ครั้งแรกใช้โอกาสล้มเหลวพื้นฐานของสายแร่ และครั้งที่สองใช้โอกาสตามค่าความอิ่มตัว ซึ่งกำหนดจากระยะที่เครื่องขุดอยู่ใกล้กับศูนย์กลางของสายแร่",
+  "compressedengineering.jei.core_sample_disclaimer": "ข้อสงวนสิทธิ์: ตัวอย่างแกนนี้แสดงไว้เพื่อเป็นตัวอย่างเท่านั้น และไม่ได้สะท้อนสายแร่ในโลกนี้",
+  "compressedengineering.jei.vein_weight_1": "น้ำหนัก: %s",
+  "compressedengineering.jei.vein_weight_2": "ค่าน้ำหนักที่สูงขึ้นทำให้สายแร่นั้นปรากฏบ่อยขึ้นเมื่อเทียบกับสายแร่อื่น",
+  "compressedengineering.jei.blastfuel": "การติดตั้งเครื่องอุ่นเตาหลอมระเบิด (Blast Furnace Preheaters) จะให้ระยะเวลาเผาไหม้ดังต่อไปนี้:",
+  "compressedengineering.jei.blastfuel.hover": "<- ข้อมูลเพิ่มเติม",
+  "compressedengineering.jei.no_preheaters": "ไม่มีเครื่องอุ่น: %s วินาที (ความเร็ว %sx)",
+  "compressedengineering.jei.one_preheater": "เครื่องอุ่นหนึ่งหน่วย: %s วินาที (ความเร็ว %sx)",
+  "compressedengineering.jei.both_preheaters": "เครื่องอุ่นทั้งสองหน่วย: %s วินาที (ความเร็ว %sx)"
+}

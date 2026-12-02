@@ -1,0 +1,12 @@
+{
+  "key.toggleLiquids": "สลับการแสดงผลของเหลว",
+  "key.toggleVisible": "สลับการมองเห็น",
+  "key.categories.theoneprobe": "The One Probe",
+  "item.theoneprobe.probe": "The One Probe",
+  "item.theoneprobe.probe_goggles": "The One Probe (Bauble)",
+  "item.theoneprobe.diamond_helmet_probe": "หมวกเกราะเพชรติดตั้งโพรบ",
+  "item.theoneprobe.gold_helmet_probe": "หมวกเกราะทองติดตั้งโพรบ",
+  "item.theoneprobe.iron_helmet_probe": "หมวกเกราะเหล็กติดตั้งโพรบ",
+  "item.theoneprobe.creativeprobe": "The Creative Probe",
+  "item.theoneprobe.probenote": "คู่มือ The One Probe"
+}

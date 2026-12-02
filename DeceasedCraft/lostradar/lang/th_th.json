@@ -1,0 +1,21 @@
+{
+  "itemGroup.lostradar": "LostRadar",
+  "lostradar.city": "เมือง",
+  "lostradar.highway": "ทางหลวง",
+  "lostradar.buildings": "อาคาร",
+  "lostradar.center": "ใจกลางเมือง",
+  "lostradar.library": "ห้องสมุดประจำเมือง",
+  "lostradar.shopping": "ศูนย์การค้า",
+  "lostradar.default": "อาคารที่ไม่ทราบชนิด",
+  "lostradar.chunk.pos": "พิกัด %s",
+  "lostradar.chunk.dist": "ระยะทาง %s",
+  "lostradar.notenoughenergy": "พลังงานไม่เพียงพอสำหรับการดำเนินการค้นหานี้!",
+  "lostradar.energylow": "พลังงานหมด!",
+  "lostradar.paused_scan": "หยุดชั่วคราว: %d%%",
+  "item.lostradar.radar": "เรดาร์",
+  "button.lostradar.scan": "สแกน",
+  "button.lostradar.clear": "ล้างข้อมูล",
+  "message.lostradar.discovered.center": "ตรวจพบใจกลางเมืองแล้ว!",
+  "message.lostradar.discovered.library": "ตรวจพบห้องสมุดแล้ว!",
+  "message.lostradar.discovered.shopping": "ตรวจพบห้างสรรพสินค้าแล้ว!"
+}

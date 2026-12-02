@@ -1,16 +1,20 @@
 """
-Translate all untranslated English values in th_th.json files using Claude Haiku API.
+Translate all untranslated English values in th_th.json files using the Claude API.
 Skips keys that already have Thai text.
 Preserves all §/& formatting codes exactly.
 
 Usage:
     pip install anthropic
-    set ANTHROPIC_API_KEY=your_key_here
+    copy .env.example .env   (then put your key in ANTHROPIC_API_KEY)
     python translate_ai.py
+
+Settings come from .env (or real environment variables, which win):
+    ANTHROPIC_API_KEY, ANTHROPIC_MODEL, TRANSLATE_EFFORT, TRANSLATE_DIR
 
 Optional flags:
     --dry-run   Show stats without calling the API
     --mod NAME  Only translate a specific mod folder (e.g. --mod spore)
+    --dir PATH  Override TRANSLATE_DIR (e.g. --dir decress_thai)
 """
 
 import json
@@ -22,9 +26,26 @@ from pathlib import Path
 
 import anthropic
 
-DECRESS_DIR = Path(__file__).parent / "decress_thai"
+ROOT = Path(__file__).parent
+
+
+def load_dotenv(path: Path) -> None:
+    if not path.is_file():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+
+
+load_dotenv(ROOT / ".env")
+
+TARGET_DIR = ROOT / os.environ.get("TRANSLATE_DIR", "DeceasedCraft")
 BATCH_SIZE = 60  # keys per API call
-MODEL = "claude-haiku-4-5-20251001"
+MODEL = os.environ.get("ANTHROPIC_MODEL", "claude-sonnet-5-5")
+EFFORT = os.environ.get("TRANSLATE_EFFORT", "low")
 
 SYSTEM_PROMPT = """You are a Minecraft mod translator. Translate English item/block names and descriptions to Thai.
 
@@ -117,31 +138,42 @@ def translate_batch(client: anthropic.Anthropic, batch: dict[str, str]) -> dict[
     payload = json.dumps(batch, ensure_ascii=False, indent=2)
     prompt = f"Translate these Minecraft values to Thai:\n\n{payload}"
 
-    response = client.messages.create(
+    # Streaming avoids HTTP timeouts with a large max_tokens. Thinking is
+    # on by default, so the reply can contain thinking blocks before the text.
+    # fallbacks="default" retries on another model if a safety classifier declines.
+    with client.beta.messages.stream(
         model=MODEL,
-        max_tokens=4096,
+        max_tokens=64000,
         system=SYSTEM_PROMPT,
+        output_config={"effort": EFFORT},
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
         messages=[{"role": "user", "content": prompt}],
-    )
+    ) as stream:
+        response = stream.get_final_message()
 
-    raw = response.content[0].text.strip()
+    if response.stop_reason == "refusal":
+        print("  [WARN] Model declined this batch, skipping")
+        return {}
+    if response.stop_reason == "max_tokens":
+        print("  [WARN] Response hit max_tokens, output may be truncated")
+
+    raw = "".join(b.text for b in response.content if b.type == "text").strip()
 
     # Strip markdown code fences if present
     raw = re.sub(r'^```(?:json)?\s*', '', raw)
     raw = re.sub(r'\s*```$', '', raw)
 
+    # Decode the first JSON object and ignore anything after it
+    # (the model sometimes appends a note or a second object).
+    start = raw.find("{")
     try:
-        result = json.loads(raw)
+        result, _ = json.JSONDecoder().raw_decode(raw, start if start >= 0 else 0)
     except json.JSONDecodeError:
-        # Try to extract JSON object from response
-        m = re.search(r'\{[\s\S]+\}', raw)
-        if m:
-            result = json.loads(m.group(0))
-        else:
-            print(f"  [WARN] Could not parse response, skipping batch")
-            return {}
+        print(f"  [WARN] Could not parse response, skipping batch")
+        return {}
 
-    return result
+    return result if isinstance(result, dict) else {}
 
 def validate_translation(original: str, translated: str) -> bool:
     orig_codes = set(extract_format_codes(original))
@@ -214,22 +246,30 @@ def main():
         if idx + 1 < len(sys.argv):
             mod_filter = sys.argv[idx + 1]
 
+    target_dir = TARGET_DIR
+    if "--dir" in sys.argv:
+        idx = sys.argv.index("--dir")
+        if idx + 1 < len(sys.argv):
+            target_dir = ROOT / sys.argv[idx + 1]
+
+    print(f"Model: {MODEL} (effort={EFFORT})  Folder: {target_dir}")
+
     if dry_run:
         print("DRY RUN — no API calls will be made\n")
         client = None
     else:
         api_key = os.environ.get("ANTHROPIC_API_KEY")
         if not api_key:
-            print("ERROR: Set ANTHROPIC_API_KEY environment variable")
+            print("ERROR: Put your key in ANTHROPIC_API_KEY in .env (see .env.example)")
             sys.exit(1)
         client = anthropic.Anthropic(api_key=api_key)
 
-    json_files = sorted(DECRESS_DIR.rglob("th_th.json"))
+    json_files = sorted(target_dir.rglob("th_th.json"))
     if mod_filter:
         json_files = [f for f in json_files if mod_filter.lower() in str(f).lower()]
 
     if not json_files:
-        print(f"No th_th.json files found under {DECRESS_DIR}")
+        print(f"No th_th.json files found under {target_dir}")
         sys.exit(1)
 
     total_stats = {"total": 0, "already_thai": 0, "to_translate": 0, "translated": 0, "failed": 0}

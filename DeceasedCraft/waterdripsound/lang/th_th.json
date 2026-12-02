@@ -1,0 +1,17 @@
+{
+  "key.waterdripsound.category": "ทั่วไป",
+  "config.waterdripsound.general": "การตั้งค่าเสียงหยด",
+  "config.waterdripsound.enable": "เปิดใช้งานเสียงหยด",
+  "config.waterdripsound.volume": "ระดับเสียงหยด",
+  "config.waterdripsound.dripChance": "โอกาสการหยด",
+  "tooltip.config.waterdripsound.dripChance": "โอกาสที่อนุภาคหยดจะปรากฏเมื่อบล็อกถูกสุ่มให้ทำงานแอนิเมชัน\nหนึ่งใน 10 = ค่าดั้งเดิม ยิ่งค่าสูงยิ่งเกิดขึ้นน้อยลง",
+  "config.waterdripsound.blockAnimateRangeMultiplier": "ตัวคูณระยะอนุภาคของบล็อก",
+  "tooltip.config.waterdripsound.blockAnimateRangeMultiplier": "คูณระยะสูงสุดของเอฟเฟกต์อนุภาคจากบล็อก\n(หยดน้ำ, ควัน, ใบไม้ร่วง, หิ่งห้อย, เสาฟองอากาศ ฯลฯ)\nส่งผลต่อเสียงบรรยากาศของบล็อกบางชนิดด้วย (ไฟ, ลาวา, พอร์ทัล ฯลฯ)\n1.0 = ค่าดั้งเดิม ยิ่งค่าสูงอนุภาคยิ่งสปอนได้ไกลขึ้น",
+  "config.waterdripsound.blockAnimateCountMultiplier": "ตัวคูณจำนวนอนุภาคของบล็อก",
+  "tooltip.config.waterdripsound.blockAnimateCountMultiplier": "คูณจำนวนบล็อกที่อัปเดตเอฟเฟกต์อนุภาคในแต่ละติ๊ก\nยิ่งตั้งค่าสูงยิ่งส่งผลต่อประสิทธิภาพอย่างเห็นได้ชัด!\n1.0 = ค่าดั้งเดิม ยิ่งค่าสูงยิ่งมีบล็อกสปอนอนุภาคมากขึ้น\nเพื่อคงความหนาแน่นเท่ากับค่าดั้งเดิม ควรตั้งเป็นกำลังสองของระยะ\n(เช่น ระยะ 2.0 -> จำนวน 4.0, ระยะ 3.0 -> จำนวน 9.0 ฯลฯ)",
+  "config.waterdripsound.blockAnimateNotSupported": "§eBlock Particle options disabled due to a mod conflict:",
+  "config.waterdripsound.blockAnimateNotSupported.effective": "§eMod \"Effective\" already has this feature",
+  "config.waterdripsound.useDripstoneSounds": "ใช้เสียงหินย้อย",
+  "tooltip.config.waterdripsound.useDripstoneSounds": "หากเปิดใช้งาน จะใช้เสียงหยดน้ำ/ลาวา\nของหินย้อยที่เพิ่มเข้ามาในเวอร์ชัน 1.17\nหากปิดใช้งาน จะใช้เสียงจาก\nเวอร์ชันเก่าของม็อด",
+  "config.waterdripsound.soundCategory": "หมวดหมู่เสียงหยด"
+}

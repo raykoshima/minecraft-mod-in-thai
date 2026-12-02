@@ -1,0 +1,9 @@
+{
+  "embeddium.conflicting_mod": "Embeddium ตรวจพบม็อดที่เป็นที่ทราบกันว่าก่อให้เกิดปัญหาด้านการเรนเดอร์/การแครช แนะนำให้ถอนการติดตั้งม็อดเหล่านั้น โปรดตรวจสอบรายการด้านล่าง",
+  "embeddium.conflicting_mod_list": "[{2}]",
+  "embeddium.search_bar_empty": "ค้นหาตัวเลือก...",
+  "embeddium.options.added_by_mod_string": "เพิ่มโดยม็อด: %s",
+  "embeddium.options.fullscreen.resolution.tooltip": "ควบคุมความละเอียดของเกมในโหมดเต็มหน้าจอ",
+  "embeddium.options.use_quad_normals_for_lighting.name": "ใช้การแรเงาควอดแบบแม่นยำ",
+  "embeddium.options.use_quad_normals_for_lighting.tooltip": "เมื่อเปิดใช้งาน Embeddium จะดำเนินการแรเงาบนหน้าบล็อกที่ไม่ใช่ของ Vanilla ตามทิศทางจริงที่หน้าบล็อกนั้นหันไป ไม่ใช่ทิศทางที่ตรงตามแนวแกน ซึ่งสามารถช่วยเพิ่มคุณภาพของแสงเมื่อปิดใช้งานระบบประมวลผลแสงเชิงทดลองของ Forge (แนะนำเพื่อประสิทธิภาพสูงสุด)\n\nไม่มีผลใดๆ หากเปิดใช้งานระบบประมวลผลแสงเชิงทดลองอยู่"
+}

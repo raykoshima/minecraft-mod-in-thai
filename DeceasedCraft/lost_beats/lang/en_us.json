@@ -1,0 +1,19 @@
+{
+  "menu.lostbeats.by_building": "By Building",
+  "menu.lostbeats.by_multi_building": "By Multi-Building",
+  "menu.lostbeats.by_city_style": "By City Style",
+  "menu.lostbeats.by_event": "By Event",
+  "menu.lostbeats.yield_to_lower_priority": "Yield",
+  "menu.lostbeats.yield_to_lower_priority.true": "Yes",
+  "menu.lostbeats.yield_to_lower_priority.true.tooltip": "When a new set of conditions is selected, the tracks belonging to the lower priority conditions will begin to play immediately.",
+  "menu.lostbeats.yield_to_lower_priority.false": "No",
+  "menu.lostbeats.yield_to_lower_priority.false.tooltip": "When a new set of conditions is selected, the tracks belonging to the lower priority conditions will wait until the current track has finished to being playing.",
+  "menu.lostbeats.edit": "Edit",
+  "menu.lostbeats.edit_song_regexes": "Edit Song Regexes",
+  "menu.lostbeats.edit_song_regexes.tooltip": "Edit the song regexes used to determine which sounds are considered music",
+  "menu.lostbeats.song_regexes": "Song Regexes",
+  "menu.lostbeats.add_regex": "Add Regex",
+  "menu.lostbeats.add_regex_tooltip": "Add a new regex to the list of song regexes",
+  "menu.lostbeats.delete_regex": "Delete Regex",
+  "menu.lostbeats.delete_regex_tooltip": "Delete the selected regex from the list of song regexes"
+}

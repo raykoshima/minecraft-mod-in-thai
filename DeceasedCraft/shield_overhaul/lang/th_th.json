@@ -1,0 +1,7 @@
+{
+  "enchantment.shield_overhaul.vigor": "พลังฮึกเหิม",
+  "enchantment.shield_overhaul.vigor.desc": "การกระแทกด้วยโล่จะสร้างแรงผลักเพิ่มเติม โดยเพิ่มขึ้นตามระดับของการเสก",
+  "effect.shield_overhaul.stun": "มึนงง",
+  "effect.shield_overhaul.stun_immunity": "ภูมิคุ้มกันอาการมึนงง",
+  "effect.shield_overhaul.stun.description": "เป้าหมายไม่สามารถเคลื่อนที่ ใช้ไอเทม หรือโจมตีได้"
+}

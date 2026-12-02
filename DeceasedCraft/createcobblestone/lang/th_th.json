@@ -1,0 +1,6 @@
+{
+  "itemGroup.create_cobblestone": "Create Cobblestone",
+  "block.createcobblestone.mechanical_generator": "เครื่องกำเนิดกลไก",
+  "block.createcobblestone.generators.hovertext.itemprefix": "ผลิต: ",
+  "block.createcobblestone.generators.hovertext.no_item": "คลิกที่เครื่องกำเนิดด้วยหินประเภทที่ต้องการ เพื่อตั้งค่าประเภทของเครื่องกำเนิด"
+}

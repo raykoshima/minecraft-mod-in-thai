@@ -1,0 +1,13 @@
+{
+  "text.nowheel.title": "Nowheel",
+  "text.nowheel.category.general": "ทั่วไป",
+  "text.nowheel.category.advanced": "การตั้งค่าขั้นสูง",
+  "text.nowheel.overrideEntityCulling": "แทนที่ขีดจำกัดของ Entity Culling",
+  "text.nowheel.overrideEntityCulling.tooltip": "แทนที่การตั้งค่าของ Entity Culling เพื่อดำเนินการคัดกรองกลไกที่ปกติจะไม่ถูกคัดกรองตามค่าเริ่มต้น สามารถเพิ่มประสิทธิภาพในบางสถานการณ์ ต้องรีสตาร์ท",
+  "text.nowheel.tickCulling": "การคัดกรองติ๊ก",
+  "text.nowheel.tickCulling.tooltip": "ข้ามติ๊กฝั่งไคลเอนต์ของเครื่องจักร Create ที่ถูกคัดกรอง ช่วยเพิ่มประสิทธิภาพ ควรปิดใช้งานหากพบว่าบางสิ่งแสดงแอนิเมชันไม่ถูกต้อง",
+  "text.nowheel.distanceCulling": "การคัดกรองตามระยะ",
+  "text.nowheel.distanceCulling.tooltip": "คัดกรองสิ่งที่ Entity Culling ไม่สามารถตรวจสอบได้ ช่วยเพิ่มประสิทธิภาพเมื่อใช้ระยะการเรนเดอร์ 8 ขึ้นไป",
+  "text.nowheel.forceRemoving": "บังคับใช้แบ็กเอนด์การลบ",
+  "text.nowheel.forceRemoving.tooltip": "เปิดใช้งานเฉพาะเมื่อประสิทธิภาพต่ำกว่า Nowheel เวอร์ชันก่อนหน้ามาก เป็นการบังคับใช้แบ็กเอนด์การลบแบบเดิมกับแบ็กเอนด์ Flywheel แบบ indirect"
+}

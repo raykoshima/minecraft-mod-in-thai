@@ -1,0 +1,6 @@
+{
+  "itemGroup.create_repair.base": "Create Repair",
+  "resourcePack.create_repair.title": "การแทนที่ทรัพยากรของ Create Repair",
+  "resourcePack.create_repair.description": "การแก้ไขโมเดลและข้อผิดพลาดการสะกดสำหรับ Create โดย Create Repair",
+  "create_repair.menu.unsupported": "Create บนเวอร์ชัน 1.20.1 ไม่ได้รับการสนับสนุนอีกต่อไป และจะไม่มีการอัปเดตเพิ่มเติม"
+}

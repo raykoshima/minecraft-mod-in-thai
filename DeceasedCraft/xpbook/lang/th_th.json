@@ -1,0 +1,7 @@
+{
+  "item.xpbook.xp_book": "แบบเก่า - คลิกขวาเพื่อแปลง",
+  "item.xpbook.xp_tome": "ตำรา XP",
+  "xpbook.tooltip.1": "กด Sneak + คลิกขวาเพื่อจัดเก็บ XP ให้ได้มากที่สุด",
+  "xpbook.tooltip.2": "คลิกขวาเพื่อนำ XP ทั้งหมดกลับคืน",
+  "xpbook.tooltip.3": "จัดเก็บ XP แล้ว %1$s/%2$s"
+}

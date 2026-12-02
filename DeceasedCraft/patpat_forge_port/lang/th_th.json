@@ -1,0 +1,7 @@
+{
+  "key.patpat_forge_port.pat": "ลูบหัว",
+  "key.categories.patpat_forge_port": "PatPat",
+  "message.patpat_forge_port.no_target": "จงมองไปที่เอนทิตีเพื่อลูบหัว!",
+  "message.patpat_forge_port.patted": "คุณลูบหัว %s แล้ว!",
+  "message.patpat_forge_port.was_patted": "คุณถูก %s ลูบหัว!"
+}

@@ -1,0 +1,13 @@
+{
+  "key.raws_visual_keybinder.category": "Visual Keybinder",
+  "key.raws_visual_keybinder.open_screen": "เปิดหน้าจอ Visual Keybinder",
+  "key.raws_visual_keybinder.switch_to_preset_1": "สลับไปยังชุดค่าที่ตั้งไว้ 1",
+  "key.raws_visual_keybinder.switch_to_preset_2": "สลับไปยังชุดค่าที่ตั้งไว้ 2",
+  "key.raws_visual_keybinder.switch_to_preset_3": "สลับไปยังชุดค่าที่ตั้งไว้ 3",
+  "key.raws_visual_keybinder.switch_to_preset_4": "สลับไปยังชุดค่าที่ตั้งไว้ 4",
+  "key.raws_visual_keybinder.switch_to_preset_5": "สลับไปยังชุดค่าที่ตั้งไว้ 5",
+  "raws_visual_keybinder.screen.button.raws_visual_keybinder_button": "Visual Keybinder",
+  "raws_visual_keybinder.action_result_message.failed_to_get_presets": "ไม่พบชุดค่าที่ตั้งไว้ %s",
+  "raws_visual_keybinder.action_result_message.loading_preset_failed": "เกิดข้อผิดพลาดในการโหลดชุดค่าที่ตั้งไว้: %s",
+  "raws_visual_keybinder.action_result_message.preset_loaded": "โหลดชุดค่าที่ตั้งไว้ %s สำเร็จ"
+}

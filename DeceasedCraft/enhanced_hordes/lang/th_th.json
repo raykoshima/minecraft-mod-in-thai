@@ -1,0 +1,12 @@
+{
+  "gamerule.ironGolemRegenPower.description": "ระดับของเอฟเฟกต์การฟื้นฟูที่ไอรอนโกเลมได้รับเมื่อไม่มีอันตราย",
+  "effect.horde_hoard.thinking": "กำลังคิด",
+  "gamerule.hordeStacking.description": "ฮอร์ดจะปีนป่ายขึ้นไปบนกันและกัน",
+  "gamerule.hordeMultiplying": "การเพิ่มจำนวนฮอร์ด",
+  "gamerule.hordeSmashingPower": "พลังทลายของฮอร์ด",
+  "gamerule.hordeSmashingPower.description": "พลังของฮอร์ด ค่าที่แนะนำคือ 3 หรือ 4 ตัวเลขยิ่งน้อยยิ่งแข็งแกร่งกว่าตัวเลขที่มากกว่า",
+  "effect.enhanced_hordes.thinking": "กำลังคิด",
+  "gamerule.hordeMultiplying.description": "มอบฮอร์ดจะขุดมอบตัวอื่นขึ้นมาเพิ่ม",
+  "gamerule.hordeStacking": "การซ้อนทับของฮอร์ด",
+  "gamerule.ironGolemRegenPower": "ระดับการฟื้นฟูของไอรอนโกเลม"
+}

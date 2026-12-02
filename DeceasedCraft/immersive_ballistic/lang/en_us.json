@@ -1,0 +1,7 @@
+{
+  "command.immersive_ballistic.help.header": "§6[Immersive Ballistic]§r Available commands:",
+  "command.immersive_ballistic.help.reload": "§e%s§r (alias §e%s§r) - Reloads configuration and regenerates block tags.",
+  "command.immersive_ballistic.reload.start": "§b[Immersive Ballistic]§r §6⚙ Reloading configuration...§r",
+  "command.immersive_ballistic.reload.success": "§b[Immersive Ballistic]§r §a✓ Reload complete.§r\n§6Next:§r run §e/tacz reload§r (or restart game/server) to apply all changes.",
+  "command.immersive_ballistic.reload.error": "§b[Immersive Ballistic]§r §c✗ Error regenerating tags:§r %s"
+}

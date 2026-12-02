@@ -1,0 +1,9 @@
+{
+  "itemGroup.Simple Shops": "Simple Shops",
+  "item.simpleshops.green_stockbar": "หน่วยตรวจสอบสต็อกสีเขียว",
+  "item.simpleshops.red_stockbar": "หน่วยตรวจสอบสต็อกสีแดง",
+  "item.simpleshops.wooden_stockbar": "หน่วยตรวจสอบสต็อกไม้",
+  "item.simpleshops.quartz_stockbar": "หน่วยตรวจสอบสต็อกควอตซ์",
+  "block.simpleshops.simple_shop": "ร้านค้าอย่างง่าย",
+  "block.simpleshops.creative_simple_shop": "ร้านค้าอย่างง่ายโหมดครีเอทีฟ"
+}

@@ -1,0 +1,6 @@
+{
+  "example_mod.configuration.client": "client",
+  "example_mod.configuration.example": "example",
+  "welcomescreen.configuration.client": "client",
+  "welcomescreen.configuration.example": "example"
+}

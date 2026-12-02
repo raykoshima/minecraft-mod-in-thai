@@ -1,0 +1,8 @@
+{
+  "key.categories.placebo": "Placebo",
+  "placebo.toggleTrails": "สลับการแสดงรอยทางของผู้สนับสนุน",
+  "placebo.toggleWings": "สลับการแสดงปีกของผู้สนับสนุน",
+  "placebo.cmd.serialize_success": "ดำเนินการบันทึก %s ไปยัง %s เรียบร้อยแล้ว",
+  "placebo.cmd.serialize_failure": "เกิดข้อผิดพลาดระหว่างกระบวนการซีเรียลไลซ์",
+  "placebo.cmd.not_found": "ไม่พบ %s ในระบบ"
+}

@@ -1,0 +1,17 @@
+{
+  "block.engtoolup.storage_drill": "บล็อกสว่าน",
+  "item.engtoolup.magnetic_drill_extender": "ส่วนต่อขยายสว่านแม่เหล็ก",
+  "item.engtoolup.steel_spring": "สปริงเหล็กกล้า",
+  "item.engtoolup.lead_drillhead": "หัวสว่านตะกั่ว",
+  "item.engtoolup.prospector_box": "กล่องสำรวจแร่",
+  "item.engtoolup.prospector_drillhead": "หัวสว่านสำรวจแร่",
+  "item.engtoolup.flashlight": "ไฟฉาย",
+  "item.engtoolup.fluid_sensor": "เซนเซอร์ตรวจจับของเหลว",
+  "item.engtoolup.antiblast_plate": "แผ่นป้องกันแรงระเบิด",
+  "itemGroup.engtoolup": "การอัปเกรดเครื่องมือวิศวกร",
+  "manual.immersiveengineering.engineers_tool_upgrades": "การอัปเกรดเครื่องมือวิศวกร",
+  "key.categories.engtoolup": "การอัปเกรดเครื่องมือวิศวกร",
+  "key.engtoolup.openManualEntry": "เปิดหัวข้อคู่มือ",
+  "tooltip.engtoolup.openManualEntry": "กด %s ค้างไว้เพื่อตรวจสอบ",
+  "tooltip.engtoolup.noKeyToManual": "กำหนดปุ่มลัด (KEYBIND) เพื่อตรวจสอบ"
+}

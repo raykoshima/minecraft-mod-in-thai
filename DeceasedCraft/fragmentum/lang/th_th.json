@@ -1,0 +1,19 @@
+{
+  "config.fragmentum.anyReloadWrapper": "%s\n\n§6⚠ ตัวเลือกนี้จำเป็นต้องโหลดโลกใหม่หรือใช้คำสั่ง /reload จึงจะมีผล!",
+  "config.fragmentum.worldReloadWrapper": "%s\n\n§6⚠ ตัวเลือกนี้จำเป็นต้องโหลดโลกใหม่จึงจะมีผล!",
+  "config.fragmentum.format.percentage": "%s%%",
+  "config.fragmentum.format.seconds": "%s วินาที",
+  "config.fragmentum.format.minutes": "%s นาที",
+  "config.fragmentum.format.blocks": "%s บล็อก",
+  "config.fragmentum.format.chunks": "%s ชังก์",
+  "config.fragmentum.format.potency.0": "I",
+  "config.fragmentum.format.potency.1": "II",
+  "config.fragmentum.format.potency.2": "III",
+  "config.fragmentum.format.potency.3": "VI",
+  "config.fragmentum.format.potency.4": "V",
+  "config.fragmentum.format.potency.5": "VI",
+  "config.fragmentum.format.potency.6": "VII",
+  "config.fragmentum.format.potency.7": "VIII",
+  "config.fragmentum.format.potency.8": "IX",
+  "config.fragmentum.format.potency.9": "X"
+}

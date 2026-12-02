@@ -1,0 +1,22 @@
+{
+  "item.cable_facades.facade_wrench": "ประแจเฟซาด",
+  "cable_facades.tooltip.toggle_transparency": "คลิกขวาเพื่อสลับ/ปิดการใช้งานความโปร่งใสของเฟซาด",
+  "cable_facades.tooltip.current_state": "สถานะปัจจุบัน: ",
+  "cable_facades.tooltip.enabled": "เปิดใช้งาน",
+  "cable_facades.tooltip.disabled": "ปิดใช้งาน",
+  "cable_facades.message.transparency_enabled": "ความโปร่งใสของเฟซาดอยู่ในสถานะ ",
+  "cable_facades.message.shaders_warning": "⚠ ",
+  "cable_facades.message.shaders_detected": "ตรวจพบเชเดอร์: ",
+  "cable_facades.message.transparency_may_not_work": "ความโปร่งใสของเฟซาดอาจไม่ทำงานอย่างถูกต้อง",
+  "cable_facades.message.directional_facade_update": "Cable Facades 2.0 เพิ่มเฟซาดแบบกำหนดทิศทาง ข้อความนี้จะแสดงเพียงครั้งเดียว โปรดตรวจสอบ",
+  "cable_facades.facade.name_prefix": "เฟซาด - ",
+  "cable_facades.facade.empty": "เฟซาด - ว่างเปล่า",
+  "cable_facades.directional_facade.name_prefix": "เฟซาดแบบกำหนดทิศทาง - ",
+  "cable_facades.directional_facade.empty": "เฟซาดแบบกำหนดทิศทาง - ว่างเปล่า",
+  "item.cable_facades.directional_facade": "เฟซาดแบบกำหนดทิศทาง",
+  "cable_facades.creative_tab": "แผ่นหน้าสายเคเบิล",
+  "cable_facades.error.cannot_facade_itself": "ไม่สามารถติดตั้งเฟซาดบล็อกด้วยบล็อกชนิดเดียวกันได้",
+  "cable_facades.error.block_disabled": "ไม่สามารถใช้บล็อกนี้เป็นฝาครอบได้ (ถูกปิดใช้งานโดยการตั้งค่า)",
+  "cable_facades.jei.facade_any_block": "เฟซาด - บล็อกใดก็ได้",
+  "cable_facades.jei.any_block": "บล็อกใดก็ได้"
+}

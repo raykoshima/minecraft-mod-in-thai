@@ -1,0 +1,23 @@
+{
+  "fastload.screen.buildingTerrain.building": "กำลังสร้างชังก์ที่มองเห็นได้",
+  "fastload.screen.buildingTerrain.preparing": "กำลังเตรียมชังก์ทั้งหมด",
+  "fastload.buildingTerrain.starting": "กำลังเริ่มเซสชัน",
+  "fastload.screen.buildingTerrain.template": "เสร็จสิ้น / เป้าหมาย",
+  "fastload.screen.config": "การกำหนดค่า Fastload",
+  "fastload.button.debug": "โหมดดีบัก",
+  "fastload.button.debug.tooltip": "ควรพิมพ์ข้อมูลดีบักลงในบันทึกระบบหรือไม่?",
+  "fastload.button.instant_load": "โหลดทันที",
+  "fastload.button.instant_load.tooltip": "ใจร้อนใช่หรือไม่? เกลียดหน้าจอโหลดใช่หรือไม่? เพียงเปิดใช้งาน โหลดโลก แล้วคุณจะเสียใจ -_-",
+  "fastload.button.local_render_chunk_radius": "รัศมีภายในเครื่อง",
+  "fastload.button.local_render_chunk_radius.tooltip": "รัศมีจำนวนชังก์เป็นวงกลมที่จะเรนเดอร์ในขั้นตอนการสร้างภูมิประเทศของ Fastload สำหรับโหมดผู้เล่นเดี่ยว",
+  "fastload.button.local_render_chunk_radius.min": "ปิดใช้งาน",
+  "fastload.button.local_render_chunk_radius.max": "บ้าไปแล้ว",
+  "fastload.button.server_render_chunk_radius": "รัศมีเซิร์ฟเวอร์",
+  "fastload.button.server_render_chunk_radius.tooltip": "รัศมีจำนวนชังก์เป็นวงกลมที่จะเรนเดอร์ในขั้นตอนการสร้างภูมิประเทศของ Fastload สำหรับเซิร์ฟเวอร์",
+  "fastload.button.server_render_chunk_radius.min": "ปิดใช้งาน",
+  "fastload.button.server_render_chunk_radius.max": "บ้าไปแล้ว",
+  "fastload.button.chunk_try_limit": "ขีดจำกัดการลองชังก์",
+  "fastload.button.chunk_try_limit.tooltip": "จำนวนครั้งที่อนุญาตให้ระบบส่งคืนจำนวนชังก์เดิมติดต่อกัน ก่อนยกเลิกการเรนเดอร์ล่วงหน้า",
+  "fastload.button.chunk_try_limit.min": "พีซีของ NASA",
+  "fastload.button.chunk_try_limit.max": "หอยทาก"
+}
