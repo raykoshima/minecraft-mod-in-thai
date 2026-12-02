@@ -22,11 +22,5 @@
   "item.deceasedcraft.incomplete_beer": "เบียร์ที่ยังไม่สมบูรณ์",
   "item.deceasedcraft.incomplete_canned_water": "น้ำกระป๋องที่ยังไม่สมบูรณ์",
   "item.deceasedcraft.incomplete_nonalcoholic_beer": "เบียร์ไร้แอลกอฮอล์ที่ยังไม่สมบูรณ์",
-  "item.deceasedcraft.incomplete_sugar_free_soda": "โซดาไร้น้ำตาลที่ยังไม่สมบูรณ์",
-  "deceasedcraft.apocalypse_mode.enabled": "เปิดใช้งานโหมดวันสิ้นโลกแล้ว",
-  "deceasedcraft.apocalypse_mode.disabled": "ปิดใช้งานโหมดวันสิ้นโลกแล้ว",
-  "deceasedcraft.apocalypse_mode.no_permission": "คุณไม่มีสิทธิ์ใช้คำสั่งนี้บนเซิร์ฟเวอร์เฉพาะ",
-  "deceasedcraft.apocalypse_mode.status": "สถานะโหมดวันสิ้นโลกปัจจุบัน: %s",
-  "deceasedcraft.apocalypse_mode.on": "เปิด",
-  "deceasedcraft.apocalypse_mode.off": "ปิด"
+  "item.deceasedcraft.incomplete_sugar_free_soda": "โซดาไร้น้ำตาลที่ยังไม่สมบูรณ์"
 }

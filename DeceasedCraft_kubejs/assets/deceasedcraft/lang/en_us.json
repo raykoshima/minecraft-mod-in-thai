@@ -22,11 +22,5 @@
   "item.deceasedcraft.incomplete_beer": "Incomplete Beer",
   "item.deceasedcraft.incomplete_canned_water": "Incomplete Canned Water",
   "item.deceasedcraft.incomplete_nonalcoholic_beer": "Incomplete Non-Alcoholic Beer",
-  "item.deceasedcraft.incomplete_sugar_free_soda": "Incomplete Sugar-Free Soda",
-  "deceasedcraft.apocalypse_mode.enabled": "Apocalypse Mode has been enabled.",
-  "deceasedcraft.apocalypse_mode.disabled": "Apocalypse Mode has been disabled.",
-  "deceasedcraft.apocalypse_mode.no_permission": "You do not have permission to use this command on a dedicated server.",
-  "deceasedcraft.apocalypse_mode.status": "Apocalypse Mode is currently: %s",
-  "deceasedcraft.apocalypse_mode.on": "enabled",
-  "deceasedcraft.apocalypse_mode.off": "disabled"
+  "item.deceasedcraft.incomplete_sugar_free_soda": "Incomplete Sugar-Free Soda"
 }
