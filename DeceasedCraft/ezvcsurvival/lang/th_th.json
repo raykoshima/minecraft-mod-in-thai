@@ -33,14 +33,14 @@
   "gui.ezvcsurvival.search": "ค้นหา",
   "gui.ezvcsurvival.enabled": "เปิดใช้งาน",
   "gui.ezvcsurvival.disabled": "ปิดใช้งาน",
-  "tooltip.ezvcsurvival.configuration": "§a§lConfiguration:",
+  "tooltip.ezvcsurvival.configuration": "§a§lการกำหนดค่า:",
   "tooltip.ezvcsurvival.enabled": "§f• %s",
-  "tooltip.ezvcsurvival.speed": "§f• Speed: %s",
-  "tooltip.ezvcsurvival.range": "§f• Range: %s",
-  "tooltip.ezvcsurvival.threshold": "§f• Threshold: %s",
-  "tooltip.ezvcsurvival.speed_multiplier": "§f• Speed Multiplier: %s",
-  "tooltip.ezvcsurvival.range_multiplier": "§f• Range Multiplier: %s",
-  "tooltip.ezvcsurvival.priority_sound": "§f• Priority Sound: %s",
-  "tooltip.ezvcsurvival.sound_reaction": "§a§lSound Reaction:",
-  "tooltip.ezvcsurvival.gunfire_reaction": "§a§lGunfire Reaction:"
+  "tooltip.ezvcsurvival.speed": "§f• ความเร็ว: %s",
+  "tooltip.ezvcsurvival.range": "§f• ระยะ: %s",
+  "tooltip.ezvcsurvival.threshold": "§f• เกณฑ์ขีดจำกัด: %s",
+  "tooltip.ezvcsurvival.speed_multiplier": "§f• ตัวคูณความเร็ว: %s",
+  "tooltip.ezvcsurvival.range_multiplier": "§f• ตัวคูณระยะ: %s",
+  "tooltip.ezvcsurvival.priority_sound": "§f• เสียงที่มีลำดับความสำคัญ: %s",
+  "tooltip.ezvcsurvival.sound_reaction": "§a§lปฏิกิริยาตอบสนองต่อเสียง:",
+  "tooltip.ezvcsurvival.gunfire_reaction": "§a§lปฏิกิริยาตอบสนองต่อเสียงปืน:"
 }

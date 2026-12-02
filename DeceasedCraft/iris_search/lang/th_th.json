@@ -6,9 +6,9 @@
   "iris_search.option_search.hint": "ค้นหาตัวเลือก...",
   "iris_search.pack_search.hint": "ค้นหาชุดเชเดอร์...",
   "iris_search.pack_search.no_results": "ไม่พบชุดเชเดอร์ที่ตรงกับการค้นหาของคุณ",
-  "iris_search.option_search.tip.menu": "§7Tip: §r§ename:§r search within a menu - §ewater:§r foam",
-  "iris_search.option_search.tip.changed": "§7Tip: §r§e*§r show only changed options - §e*§remissive",
-  "iris_search.option_search.tip.jump": "§7Tip: §r§eCtrl+Click§r a result to jump to its menu",
+  "iris_search.option_search.tip.menu": "§7เคล็ดลับ: §r§ename:§r ค้นหาภายในเมนู - §ewater:§r foam",
+  "iris_search.option_search.tip.changed": "§7เคล็ดลับ: §r§e*§r แสดงเฉพาะตัวเลือกที่มีการเปลี่ยนแปลง - §e*§remissive",
+  "iris_search.option_search.tip.jump": "§7เคล็ดลับ: §r§eCtrl+คลิก§r ที่ผลลัพธ์เพื่อไปยังเมนูของผลลัพธ์นั้น",
   "iris_search.option_search.jump_hint": "กด Ctrl+คลิก เพื่อเปิดเมนู",
   "fml.menu.mods.info.description.iris_search": "ม็อดที่เพิ่มแถบค้นหาให้กับม็อด Iris",
   "modmenu.descriptionTranslation.iris_search": "ม็อดที่เพิ่มแถบค้นหาให้กับม็อด Iris"

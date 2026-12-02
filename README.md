@@ -17,6 +17,7 @@ This repository is dedicated to translating Minecraft mods and modpack (that I p
 | Modpack   | Source                                                              | Modpack version | Status | Download |
 |-----------|---------------------------------------------------------------------|--------|--------|------|
 | Beyond The Horizon | [![CurseForge Logo](https://raw.githubusercontent.com/TheUsefulLists/assets/main/Images/Platform_Icons/CurseForge.png)Curseforge](https://www.curseforge.com/minecraft/modpacks/bth-beyond-the-horizon) | 1.9 | ⏳ Translating | Click Here |
+| DeceasedCraft | [GitHub](https://github.com/TqLxQuanZ/DeceasedCraft_OpenBeta) | 1.20.1 (Forge) | 🧪 Translated with AI, testing in game | Coming soon |
 
 ---
 
@@ -67,6 +68,7 @@ repo นี้สร้างขึ้นเพื่อแปล Minecraft mods
 | Modpack   | แหล่งที่มา                                                          | เวอร์ชั่น modpack | สถานะ | ดาวน์โหลด |
 |-----------|---------------------------------------------------------------------|--------|--------|------|
 | Beyond The Horizon | [![CurseForge Logo](https://raw.githubusercontent.com/TheUsefulLists/assets/main/Images/Platform_Icons/CurseForge.png)Curseforge](https://www.curseforge.com/minecraft/modpacks/bth-beyond-the-horizon) | 1.9 | ⏳ กำลังแปล | คลิกที่นี่ |
+| DeceasedCraft | [GitHub](https://github.com/TqLxQuanZ/DeceasedCraft_OpenBeta) | 1.20.1 (Forge) | 🧪 แปลด้วย AI แล้ว กำลังเทสต์ในเกม | เร็ว ๆ นี้ |
 
 ---
 

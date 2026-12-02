@@ -181,7 +181,7 @@
   "gui.xaero_waypoint_name": "ชื่อจุดเดินทาง",
   "gui.xaero_set_name": "ชื่อชุด",
   "gui.xaero_render_layer": "เลเยอร์การแสดงผลซ้อนทับ",
-  "gui.xaero_visit_needed": "§eYou need to visit this dimension first to convert it to the new format!",
+  "gui.xaero_visit_needed": "§eคุณต้องเข้าไปยังมิตินี้ก่อนเพื่อแปลงเป็นรูปแบบใหม่!",
   "gui.xaero_cross_tp": "เทเลพอร์ตข้ามมิติ",
   "gui.xaero_unreachable_dimension": "ไม่สามารถเข้าถึงมิติปลายทางได้",
   "gui.xaero_show_time": "แสดงเวลาในเกม",

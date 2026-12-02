@@ -36,10 +36,10 @@
   "item.rocks.netherrack_splitter": "เครื่องผ่าหินเนเธอร์แร็ก",
   "item.rocks.soul_soil_splitter": "เครื่องผ่าหินดินวิญญาณ",
   "rocks.midnightconfig.title": "การตั้งค่า This Rocks!",
-  "rocks.midnightconfig.needs_restart": "§c Restart game after changing config!",
-  "rocks.midnightconfig.rocks": "§aRocks",
-  "rocks.midnightconfig.sticks": "§aSticks",
-  "rocks.midnightconfig.misc": "§aMiscellaneous",
+  "rocks.midnightconfig.needs_restart": "§c โปรดรีสตาร์ทเกมหลังจากเปลี่ยนแปลงการตั้งค่า!",
+  "rocks.midnightconfig.rocks": "§aหิน",
+  "rocks.midnightconfig.sticks": "§aไม้",
+  "rocks.midnightconfig.misc": "§aเบ็ดเตล็ด",
   "rocks.midnightconfig.underwater_seashell": "เปลือกหอยใต้น้ำ",
   "rocks.midnightconfig.underwater_starfish": "ปลาดาวใต้น้ำ"
 }

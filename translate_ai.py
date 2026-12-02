@@ -114,7 +114,7 @@ _SKIP_EXACT = {"none", "true", "false", "default", "null", "yes", "no"}
 _SKIP_PATTERN = re.compile(
     r'^('
     r'[\s\d§&%{}\\n,.:;!\-_=+*/()\'\"]*'  # only symbols/numbers/codes
-    r'|[§&][0-9a-fk-or].*'                 # starts with a formatting code only
+    r'|(?:[§&][0-9a-fk-or]|\s)+'           # nothing but formatting codes
     r'|%\w+(\$\w+)?'                        # pure placeholder like %s %1$s
     r'|\{[^}]+\}'                           # pure template variable like {0}
     r')$'

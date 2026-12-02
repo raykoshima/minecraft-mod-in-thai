@@ -33,7 +33,7 @@
   "config.entity_features.sounds_main": "เสียง",
   "config.entity_features.textures_main": "เท็กซ์เจอร์",
   "config.entity_features.undo": "เลิกทำการเปลี่ยนแปลง",
-  "config.entity_features.warnings_main": "§4Warnings",
+  "config.entity_features.warnings_main": "§4คำเตือน",
   "config.entity_texture_features.Debug_log_mode.chat": "แชท",
   "config.entity_texture_features.Debug_log_mode.log": "บันทึก",
   "config.entity_texture_features.Debug_log_mode.none": "None",
