@@ -1,0 +1,16 @@
+{
+  "fml.menu.mods.filter_updates": "แสดงเฉพาะมอดที่มีการอัปเดต",
+  "catalogue.gui.internal_libraries": "แสดงไลบรารีภายใน",
+  "catalogue.gui.no_selection": "ยังไม่ได้เลือกมอด...",
+  "catalogue.gui.mod_list": "มอด",
+  "catalogue.gui.search": "ค้นหา",
+  "catalogue.gui.config": "ตั้งค่า",
+  "catalogue.gui.open_mods_folder": "เปิดโฟลเดอร์ Mods",
+  "catalogue.gui.licenses": "สัญญาอนุญาต: %s",
+  "catalogue.gui.authors": "ผู้สร้าง: %s",
+  "catalogue.gui.contributors": "ผู้มีส่วนร่วม: %s",
+  "catalogue.gui.credits": "เครดิต: %s",
+  "catalogue.gui.version": "เวอร์ชัน: %s",
+  "catalogue.gui.update_available": "อัปเดต: %s",
+  "catalogue.gui.info": "เมนูนี้จัดทำโดย Catalogue คลิกที่นี่เพื่อเปิดหน้า CurseForge ของมอดนี้!"
+}

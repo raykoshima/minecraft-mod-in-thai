@@ -1,0 +1,9 @@
+{
+  "embeddium.conflicting_mod": "Embeddium ตรวจพบมอดที่ทราบกันว่าทำให้เกิดปัญหาด้านการเรนเดอร์หรือเกมล่ม แนะนำให้ถอดถอนออก ดูรายชื่อได้ที่ด้านล่าง",
+  "embeddium.conflicting_mod_list": "[{2}]",
+  "embeddium.search_bar_empty": "ค้นหาตัวเลือก...",
+  "embeddium.options.added_by_mod_string": "เพิ่มโดยมอด: %s",
+  "embeddium.options.fullscreen.resolution.tooltip": "ควบคุมความละเอียดของหน้าจอในเกมในโหมดเต็มจอ",
+  "embeddium.options.use_quad_normals_for_lighting.name": "ใช้แสงเงาแบบ Quad ที่แม่นยำ",
+  "embeddium.options.use_quad_normals_for_lighting.tooltip": "เมื่อเปิดใช้งาน Embeddium จะคำนวณแสงเงาบนหน้าบล็อกที่ไม่ใช่แบบมาตรฐานจากทิศทางจริงที่หน้าบล็อกนั้นหันไป แทนที่จะใช้ทิศทางตามแกน ซึ่งจะช่วยปรับปรุงคุณภาพแสงเมื่อปิดใช้งานท่อส่งแสงแบบทดลองของ Forge (ซึ่งแนะนำให้ปิดเพื่อประสิทธิภาพสูงสุด)\n\nจะไม่ส่งผลกระทบใดๆ หากเปิดใช้งานท่อส่งแสงแบบทดลอง"
+}

@@ -1,0 +1,7 @@
+{
+  "item.deceased_expansion.pity_slip": " slipsปลอบใจ (Pity Slip)",
+  "item.deceased_expansion.pity_slip.desc": "โชคร้ายสิ้นดี",
+  "item.deceased_expansion.pity_slip.desc.use": "ใช้เพื่อรับเงินเพียงเล็กน้อยอย่างน่าเวทนา",
+  "item.deceased_expansion.pity_slip.use.fail": "ไม่สามารถเก็บเงินเข้ากระเป๋าได้ กำลังทำของหล่น",
+  "deceased_expansion.gun.error": "ไม่มีปืน"
+}

@@ -1,0 +1,10 @@
+{
+  "searchable_ftbquests.gui.search": "ค้นหา",
+  "searchable_ftbquests.gui.navigate": "ไปยัง",
+  "searchable_ftbquests.gui.preview": "ดูตัวอย่าง",
+  "searchable_ftbquests.gui.search.ghost": "พิมพ์เพื่อค้นหา... | พิมพ์ '[' เพื่อค้นหาแบบกรอง",
+  "fluid.searchable_ftbquests.unknown": "ของเหลวที่ไม่ทราบชื่อ",
+  "item.searchable_ftbquests.unknown": "ไอเทมที่ไม่ทราบชื่อ (Unknown Item)",
+  "block.searchable_ftbquests.unknown": "บล็อกที่ไม่ทราบชื่อ (Unknown Block)",
+  "entity.searchable_ftbquests.unknown": "เอนทิตีที่ไม่ทราบชื่อ"
+}

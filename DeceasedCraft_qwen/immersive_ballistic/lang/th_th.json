@@ -1,0 +1,7 @@
+{
+  "command.immersive_ballistic.help.header": "§6[Immersive Ballistic]§r คำสั่งที่ใช้งานได้:",
+  "command.immersive_ballistic.help.reload": "§e%s§r (ชื่ออื่น §e%s§r) - โหลดการตั้งค่าใหม่และสร้างแท็กบล็อกใหม่",
+  "command.immersive_ballistic.reload.start": "§b[Immersive Ballistic]§r §6⚙ กำลังโหลดการตั้งค่าใหม่...§r",
+  "command.immersive_ballistic.reload.success": "§b[Immersive Ballistic]§r §a✓ โหลดเสร็จสมบูรณ์§r\n§6ขั้นตอนต่อไป:§r รัน §e/tacz reload§r (หรือรีสตาร์ทเกม/เซิร์ฟเวอร์) เพื่อยืนยันการเปลี่ยนแปลงทั้งหมด",
+  "command.immersive_ballistic.reload.error": "§b[Immersive Ballistic]§r §c✗ ข้อผิดพลาดขณะสร้างแท็กใหม่:§r %s"
+}

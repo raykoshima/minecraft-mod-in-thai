@@ -1,0 +1,4 @@
+{
+  "commands.terrablender.biomeparams.success": "พารามิเตอร์ที่ตำแหน่ง %s %s %s: %s",
+  "commands.terrablender.biomeparams.failed": "ไม่สามารถระบุพารามิเตอร์ได้"
+}

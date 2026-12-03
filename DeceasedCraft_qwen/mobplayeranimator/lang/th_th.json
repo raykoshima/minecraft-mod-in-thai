@@ -1,0 +1,14 @@
+{
+  "entity_model_features.config.variable_explanation.mobplayeranimator.is_playeranimator_animation_active": "ถ้ามีแอนิเมชันจาก Player Animator กำลังทำงานอยู่",
+  "text.autoconfig.mobplayeranimator.title": "Mob Player Animator",
+  "text.autoconfig.mobplayeranimator.option.client.is_emf_animation_halt_enabled": "หยุดแอนิเมชัน EMF",
+  "text.autoconfig.mobplayeranimator.option.client.is_emf_animation_halt_enabled.@Tooltip": "หยุดไม่ให้แอนิเมชันจาก Entity Model Features ทำงานเมื่อมีแอนิเมชันจาก Player Animator กำลังทำงานอยู่",
+  "text.autoconfig.mobplayeranimator.option.client.emf_animation_halt_blacklist": "รายชื่อสิ่งมีชีวิตที่หยุดแอนิเมชัน EMF",
+  "text.autoconfig.mobplayeranimator.option.client.emf_animation_halt_blacklist.@Tooltip": "สำหรับสิ่งมีชีวิตเหล่านี้ จะไม่หยุดแอนิเมชัน EMF ของพวกมันเมื่อมีแอนิเมชันจาก Player Animator กำลังทำงานอยู่",
+  "text.autoconfig.mobplayeranimator.option.client.emf_animation_halt_animation_blacklist": "รายชื่อแอนิเมชันที่หยุดแอนิเมชัน EMF",
+  "text.autoconfig.mobplayeranimator.option.client.emf_animation_halt_animation_blacklist.@Tooltip": "สำหรับแอนิเมชัน Player Animator เหล่านี้ จะไม่ทำให้แอนิเมชัน EMF หยุดทำงานเมื่อมีเพียงแอนิเมชันเหล่านี้เท่านั้นที่กำลังทำงานอยู่",
+  "text.autoconfig.mobplayeranimator.option.client.emf_force_vanilla_models": "บังคับใช้โมเดล Vanilla สำหรับ EMF",
+  "text.autoconfig.mobplayeranimator.option.client.emf_force_vanilla_models.@Tooltip": "สำหรับสิ่งมีชีวิตเหล่านี้ จะบังคับให้ EMF ใช้โมเดล Vanilla แทนที่จะหยุดแอนิเมชันของพวกมันเมื่อมีแอนิเมชันจาก Player Animator กำลังทำงานอยู่",
+  "text.autoconfig.mobplayeranimator.option.client.guess_emf_part_modifier_animated_groups": "เดากลุ่มแอนิเมชันของ EMF Part Modifier",
+  "text.autoconfig.mobplayeranimator.option.client.guess_emf_part_modifier_animated_groups.@Tooltip": "เมื่อไม่ได้ระบุกลุ่มแอนิเมชันสำหรับ EMF Part Modifier ให้ระบบภายในเดากลุ่มที่เหมาะสมให้"
+}

@@ -1,0 +1,9 @@
+{
+  "itemGroup.Simple Shops": "ร้านค้านิยม",
+  "item.simpleshops.green_stockbar": "ตัวดูคลังสีเขียว (Green Stock Viewer)",
+  "item.simpleshops.red_stockbar": "ตัวดูคลังสีแดง (Red Stock Viewer)",
+  "item.simpleshops.wooden_stockbar": "ตัวดูคลังไม้ (Wooden Stock Viewer)",
+  "item.simpleshops.quartz_stockbar": "ตัวดูคลังควอตซ์ (Quartz Stock Viewer)",
+  "block.simpleshops.simple_shop": "ร้านค้าทั่วไป (Simple Shop)",
+  "block.simpleshops.creative_simple_shop": "ร้านค้าทั่วไปแบบครีเอทีฟ (Creative Simple Shop)"
+}

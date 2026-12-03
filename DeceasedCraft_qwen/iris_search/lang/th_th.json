@@ -1,0 +1,15 @@
+{
+  "iris_search.button.search": "ค้นหา",
+  "iris_search.button.clear": "ล้าง",
+  "iris_search.tooltip.search": "ค้นหาการตั้งค่า Shader (Ctrl + F)",
+  "iris_search.tooltip.clear": "ออกจากค้นหา Shader (Esc)",
+  "iris_search.option_search.hint": "ค้นหาตัวเลือก...",
+  "iris_search.pack_search.hint": "ค้นหา Shader Packs...",
+  "iris_search.pack_search.no_results": "ไม่พบ Shader Pack ที่ตรงกับคำค้นหาของคุณ",
+  "iris_search.option_search.tip.menu": "§7เคล็ดลับ: §r§eชื่อ:§r ค้นหาภายในเมนู - §eน้ำ:§r ฟอง",
+  "iris_search.option_search.tip.changed": "§7เคล็ดลับ: §r§e*§r แสดงเฉพาะตัวเลือกที่เปลี่ยนแปลง - §e*§r emissive",
+  "iris_search.option_search.tip.jump": "§7เคล็ดลับ: §r§eกด Ctrl+คลิก§r ที่ผลลัพธ์เพื่อกระโดดไปยังเมนูของมัน",
+  "iris_search.option_search.jump_hint": "กด Ctrl+คลิก เพื่อเปิดเมนู",
+  "fml.menu.mods.info.description.iris_search": "มอดที่เพิ่มแถบค้นหาให้กับมอด Iris",
+  "modmenu.descriptionTranslation.iris_search": "มอดที่เพิ่มแถบค้นหาให้กับมอด Iris"
+}

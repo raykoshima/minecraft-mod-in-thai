@@ -1,0 +1,9 @@
+{
+  "itemGroup.rsrequestify": "RS: Requestify",
+  "block.rsrequestify.requester": "ตัวสั่งการ (Requester)",
+  "button.refinedstoragerequestify:requester.save": "บันทึก",
+  "tooltip.refinedstoragerequestify:requester.missing": "วัตถุดิบขาดแคลน",
+  "block.rsrequestify.crafting_emitter": "ตัวส่งสัญญาณการคราฟต์ (Crafting Emitter)",
+  "block.rsrequestify.crafting_emitter.tooltip": "ส่งสัญญาณเรดสโตนเมื่อมีการคราฟต์ไอเทมหรือของเหลวในรายการกรอง",
+  "block.rsrequestify.requester.tooltip": "รักษาปริมาณไอเทมหรือของเหลวในรายการกรองให้มีเพียงพอตามจำนวนที่กำหนด"
+}

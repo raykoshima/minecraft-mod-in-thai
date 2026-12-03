@@ -24,7 +24,7 @@ import json
 import os
 import re
 import sys
-import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
 ROOT = Path(__file__).parent
@@ -51,12 +51,33 @@ if PROVIDER == "anthropic":
 else:
     MODEL = os.environ.get("OPENAI_MODEL", "qwen3.8-flash-next-uncen")
 EFFORT = os.environ.get("TRANSLATE_EFFORT", "low")
+CONCURRENCY = int(os.environ.get("TRANSLATE_CONCURRENCY", "8"))  # API calls at once
 
 SYSTEM_PROMPT = """You are a Minecraft mod translator. Translate English item/block names and descriptions to Thai.
 
-## Tone
-Use natural Thai with a military/formal tone. Prefer formal vocabulary such as:
-ดำเนินการ, ปฏิบัติการ, ติดตั้ง, ตรวจสอบ, ระบบ, หน่วย, ปฏิบัติ
+## Setting and tone
+This modpack is a zombie apocalypse survival game: the world has fallen to an
+infection, and the player scavenges, crafts and fights to stay alive.
+Write natural Thai that fits that world: tense, gritty and survival-focused, like
+a Thai zombie survival game or film. Item names stay short and clear; descriptions
+and quest text may carry the mood of danger and scarcity. Keep the military flavor
+for weapons, gear and radio messages (ปฏิบัติการ, ยุทโธปกรณ์, หน่วย), but do not
+make everyday items sound like formal paperwork.
+
+## Apocalypse terminology (always use these)
+- Zombie / Undead → ซอมบี้
+- Infected → ผู้ติดเชื้อ
+- Infection → การติดเชื้อ
+- Horde → ฝูงซอมบี้
+- Outbreak → การระบาด
+- Survivor → ผู้รอดชีวิต
+- Supplies / Loot → เสบียง
+- Scavenge → ค้นหาเสบียง
+- Bandit / Raider → โจร
+- Safe zone → เขตปลอดภัย
+- Radiation → กัมมันตรังสี
+- Bite → รอยกัด
+- Cure → ยารักษา
 
 ## Standard Minecraft Terminology (always use these)
 - Armor → ชุดเกราะ
@@ -154,8 +175,13 @@ def make_client():
 
 
 def call_openai(client, prompt: str) -> str:
+    # Qwen3-style servers accept enable_thinking; thinking roughly doubles the time per batch
+    extra = None
+    if os.environ.get("TRANSLATE_THINKING", "off").lower() == "off":
+        extra = {"chat_template_kwargs": {"enable_thinking": False}}
     response = client.chat.completions.create(
         model=MODEL,
+        extra_body=extra,
         messages=[
             {"role": "system", "content": SYSTEM_PROMPT},
             {"role": "user", "content": prompt},
@@ -215,67 +241,72 @@ def translate_batch(client, batch: dict[str, str]) -> dict[str, str]:
 
     return result if isinstance(result, dict) else {}
 
+CJK = re.compile(r"[぀-ヿ㐀-鿿가-힯]")
+BROKEN_CODE = re.compile(r"[§&](?![0-9a-fk-or])")  # e.g. "§า"
+
+
 def validate_translation(original: str, translated: str) -> bool:
+    # Some models (Qwen) leak Chinese words into Thai output
+    if CJK.search(translated) and not CJK.search(original):
+        return False
+    if len(BROKEN_CODE.findall(translated)) > len(BROKEN_CODE.findall(original)):
+        return False
     orig_codes = set(extract_format_codes(original))
     trans_codes = set(extract_format_codes(translated))
     return orig_codes == trans_codes
 
-def process_file(client, json_path: Path, dry_run: bool) -> dict:
+def translate_chunk(client, chunk: dict[str, str], label: str) -> tuple[dict[str, str], int]:
+    """Translate one batch. Returns (accepted translations, failed count)."""
+    try:
+        translations = translate_batch(client, chunk)
+    except Exception as e:
+        print(f"  [ERROR] {label}: API error: {e}", flush=True)
+        return {}, len(chunk)
+
+    accepted, failed = {}, 0
+    for k, original in chunk.items():
+        translated = translations.get(k) or translations.get(original)
+        if not translated:
+            failed += 1
+        elif not validate_translation(original, translated):
+            print(f"  [WARN] {label}: rejected translation for key '{k}', keeping original", flush=True)
+            failed += 1
+        else:
+            accepted[k] = translated
+    return accepted, failed
+
+
+def process_file(client, pool: ThreadPoolExecutor | None, json_path: Path, dry_run: bool) -> dict:
     with open(json_path, encoding="utf-8") as f:
         data: dict[str, str] = json.load(f)
 
     to_translate = {k: v for k, v in data.items() if needs_translation(v)}
-    already_done = len(data) - len(to_translate)
-
     stats = {
         "total": len(data),
-        "already_thai": already_done,
+        "already_thai": len(data) - len(to_translate),
         "to_translate": len(to_translate),
         "translated": 0,
         "failed": 0,
     }
-
     if dry_run or not to_translate:
         return stats
 
-    result = dict(data)  # copy
-
-    keys = list(to_translate.keys())
-    for i in range(0, len(keys), BATCH_SIZE):
-        chunk_keys = keys[i:i + BATCH_SIZE]
-        chunk = {k: to_translate[k] for k in chunk_keys}
-
-        try:
-            translations = translate_batch(client, chunk)
-        except Exception as e:
-            print(f"  [ERROR] API error: {e}")
-            stats["failed"] += len(chunk_keys)
-            time.sleep(2)
-            continue
-
-        for k in chunk_keys:
-            original = to_translate[k]
-            translated = translations.get(k) or translations.get(original)
-
-            if not translated:
-                stats["failed"] += 1
-                continue
-
-            if not validate_translation(original, translated):
-                print(f"  [WARN] Format code mismatch for key '{k}', keeping original")
-                stats["failed"] += 1
-                continue
-
-            result[k] = translated
-            stats["translated"] += 1
-
-        # Small delay to avoid rate limiting
-        if i + BATCH_SIZE < len(keys):
-            time.sleep(0.3)
+    # Split the file into batches and hand them all to the shared pool at once
+    label = json_path.parent.parent.name
+    keys = list(to_translate)
+    futures = [
+        pool.submit(translate_chunk, client, {k: to_translate[k] for k in keys[i:i + BATCH_SIZE]}, label)
+        for i in range(0, len(keys), BATCH_SIZE)
+    ]
+    result = dict(data)
+    for future in futures:
+        accepted, failed = future.result()
+        result.update(accepted)
+        stats["translated"] += len(accepted)
+        stats["failed"] += failed
 
     with open(json_path, "w", encoding="utf-8") as f:
         json.dump(result, f, ensure_ascii=False, indent=2)
-
     return stats
 
 def main():
@@ -292,7 +323,7 @@ def main():
         if idx + 1 < len(sys.argv):
             target_dir = ROOT / sys.argv[idx + 1]
 
-    print(f"Model: {MODEL} (effort={EFFORT})  Folder: {target_dir}")
+    print(f"Model: {MODEL} (effort={EFFORT}, concurrency={CONCURRENCY})  Folder: {target_dir}")
 
     if dry_run:
         print("DRY RUN — no API calls will be made\n")
@@ -310,19 +341,23 @@ def main():
 
     total_stats = {"total": 0, "already_thai": 0, "to_translate": 0, "translated": 0, "failed": 0}
 
-    for i, json_path in enumerate(json_files, 1):
-        mod_name = json_path.parent.parent.name
-        print(f"[{i}/{len(json_files)}] {mod_name} ... ", end="", flush=True)
-
-        stats = process_file(client, json_path, dry_run)
-
-        for k in total_stats:
-            total_stats[k] += stats[k]
-
-        if dry_run:
-            print(f"{stats['to_translate']} need translation (of {stats['total']})")
-        else:
-            print(f"translated={stats['translated']} failed={stats['failed']} skipped(already thai)={stats['already_thai']}")
+    # Batches from every file share one pool, so up to CONCURRENCY requests run
+    # at once. Files get their own pool so a big file doesn't hold up the rest.
+    batch_pool = None if dry_run else ThreadPoolExecutor(CONCURRENCY)
+    with ThreadPoolExecutor(1 if dry_run else CONCURRENCY) as file_pool:
+        futures = {file_pool.submit(process_file, client, batch_pool, p, dry_run): p for p in json_files}
+        for done, future in enumerate(as_completed(futures), 1):
+            mod_name = futures[future].parent.parent.name
+            stats = future.result()
+            for k in total_stats:
+                total_stats[k] += stats[k]
+            if dry_run:
+                result = f"{stats['to_translate']} need translation (of {stats['total']})"
+            else:
+                result = f"translated={stats['translated']} failed={stats['failed']} skipped(already thai)={stats['already_thai']}"
+            print(f"[{done}/{len(json_files)}] {mod_name} ... {result}", flush=True)
+    if batch_pool:
+        batch_pool.shutdown()
 
     print(f"\n{'='*50}")
     print(f"TOTAL: {total_stats['total']} keys across {len(json_files)} files")

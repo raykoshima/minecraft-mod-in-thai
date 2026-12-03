@@ -1,0 +1,17 @@
+{
+  "compressedengineering.jei.assembler_title": "เครื่องประกอบ",
+  "compressedengineering.jei.excavator_title": "สายแร่รถขุด",
+  "compressedengineering.jei.basefailchance": "โอกาสพื้นฐานที่จะได้ของเสีย: %s",
+  "compressedengineering.jei.basefailchance_nospoils": "โอกาสไม่ได้ของเลย: %s",
+  "compressedengineering.jei.outputchance": "โอกาส: %s",
+  "compressedengineering.jei.dimensions_list": "ID มิติที่อนุญาต:",
+  "compressedengineering.jei.spoils_guide": "รถขุดอาจขุดแล้วไม่ได้อะไรออกมาเลย แต่ได้ของเสียแทน การตรวจสอบนี้ทำสองครั้ง: ครั้งแรกใช้โอกาสการเสียพื้นฐานของสายแร่ และครั้งที่สองใช้โอกาสที่ขึ้นกับความอิ่มตัว ซึ่งขึ้นอยู่กับว่ารถขุดอยู่ใกล้กลางสายแร่แค่ไหน",
+  "compressedengineering.jei.core_sample_disclaimer": "หมายเหตุ: ตัวอย่างแกนนี้เป็นเพียงตัวอย่างประกอบ ไม่สะท้อนสายแร่จริงในโลกนี้",
+  "compressedengineering.jei.vein_weight_1": "น้ำหนัก: %s",
+  "compressedengineering.jei.vein_weight_2": "ค่าน้ำหนักยิ่งสูง สายแร่นั้นยิ่งพบได้บ่อยเมื่อเทียบกับสายแร่ชนิดอื่น",
+  "compressedengineering.jei.blastfuel": "ติดตั้งตัวอุ่นก่อนของเตาหลอมเป่าเพิ่มเติม จะได้อุณหภูมิเผาไหม้ดังนี้:",
+  "compressedengineering.jei.blastfuel.hover": "<- ข้อมูลเพิ่มเติม",
+  "compressedengineering.jei.no_preheaters": "ไม่มีตัวอุ่นก่อน: %s วินาที (เร็วขึ้น %sx)",
+  "compressedengineering.jei.one_preheater": "ตัวอุ่นก่อน 1 ตัว: %s วินาที (เร็วขึ้น %sx)",
+  "compressedengineering.jei.both_preheaters": "ตัวอุ่นก่อนครบ 2 ตัว: %s วินาที (เร็วขึ้น %sx)"
+}

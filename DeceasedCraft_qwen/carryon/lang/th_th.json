@@ -1,0 +1,14 @@
+{
+  "carryon.category.settings": "การตั้งค่า",
+  "carryon.category.blacklist": "รายการต้องห้าม",
+  "carryon.category.modeloverrides": "การแทนที่โมเดล (ขั้นสูง)",
+  "carryon.category.custompickupconditions": "เงื่อนไขการเก็บแบบกำหนดเอง (ขั้นสูง)",
+  "carryon.category.whitelist": "รายการอนุญาต",
+  "carryon.general.modeloverrides.modeloverrides": "การแทนที่โมเดล",
+  "carryon.general.blacklist.forbiddenentities": "สิ่งมีชีวิตที่ผู้เล่นไม่สามารถเก็บได้",
+  "carryon.general.blacklist.forbiddentiles": "บล็อกที่ผู้เล่นไม่สามารถเก็บได้",
+  "carryon.category.custompickupconditions.custompickupconditionsblocks": "เงื่อนไขการเก็บบล็อกแบบกำหนดเอง",
+  "carryon.category.custompickupconditions.custompickupconditionsentities": "เงื่อนไขการเก็บสิ่งมีชีวิตแบบกำหนดเอง",
+  "key.carry.desc": "แบก",
+  "key.carry.category": "หิ้ว"
+}

@@ -1,0 +1,13 @@
+{
+  "key.raws_visual_keybinder.category": "ตัวจัดการปุ่มกดแบบเห็น",
+  "key.raws_visual_keybinder.open_screen": "เปิดหน้าจอตัวจัดการปุ่มกดแบบเห็น",
+  "key.raws_visual_keybinder.switch_to_preset_1": "สลับเป็นค่าที่ตั้งไว้ 1",
+  "key.raws_visual_keybinder.switch_to_preset_2": "สลับเป็นค่าที่ตั้งไว้ 2",
+  "key.raws_visual_keybinder.switch_to_preset_3": "สลับเป็นค่าที่ตั้งไว้ 3",
+  "key.raws_visual_keybinder.switch_to_preset_4": "สลับเป็นค่าที่ตั้งไว้ 4",
+  "key.raws_visual_keybinder.switch_to_preset_5": "สลับเป็นค่าที่ตั้งไว้ 5",
+  "raws_visual_keybinder.screen.button.raws_visual_keybinder_button": "ตัวจัดการปุ่มกดแบบเห็น",
+  "raws_visual_keybinder.action_result_message.failed_to_get_presets": "ไม่พบค่าที่ตั้งไว้ %s",
+  "raws_visual_keybinder.action_result_message.loading_preset_failed": "เกิดข้อผิดพลาดขณะโหลดค่าที่ตั้งไว้: %s",
+  "raws_visual_keybinder.action_result_message.preset_loaded": "โหลดค่าที่ตั้งไว้ %s สำเร็จ"
+}

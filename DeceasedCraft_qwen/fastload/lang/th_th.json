@@ -1,0 +1,23 @@
+{
+  "fastload.screen.buildingTerrain.building": "สร้างพื้นที่มองเห็น",
+  "fastload.screen.buildingTerrain.preparing": "เตรียมพื้นที่ทั้งหมด",
+  "fastload.buildingTerrain.starting": "เริ่มเซสชัน",
+  "fastload.screen.buildingTerrain.template": "เสร็จสิ้น / เป้าหมาย",
+  "fastload.screen.config": "การตั้งค่า Fastload",
+  "fastload.button.debug": "โหมดดีบัก",
+  "fastload.button.debug.tooltip": "ต้องการให้บันทึกข้อความดีบักในไฟล์ log หรือไม่?",
+  "fastload.button.instant_load": "โหลดทันที",
+  "fastload.button.instant_load.tooltip": "ใจร้อนใช่ไหม? เกลียดหน้าโหลดใช่หรือไม่? เปิดมัน โหลดโลก แล้วคุณจะเสียใจ -_-",
+  "fastload.button.local_render_chunk_radius": "รัศมีท้องถิ่น",
+  "fastload.button.local_render_chunk_radius.tooltip": "รัศมีของจำนวน chunk ในวงกลมที่จะแสดงผลในโหมด Building Terrain สำหรับการเล่นคนเดียว",
+  "fastload.button.local_render_chunk_radius.min": "ปิด",
+  "fastload.button.local_render_chunk_radius.max": "เวรกรรม",
+  "fastload.button.server_render_chunk_radius": "รัศมีเซิร์ฟเวอร์",
+  "fastload.button.server_render_chunk_radius.tooltip": "รัศมีของจำนวน chunk ในวงกลมที่จะแสดงผลในโหมด Building Terrain สำหรับเซิร์ฟเวอร์",
+  "fastload.button.server_render_chunk_radius.min": "ปิด",
+  "fastload.button.server_render_chunk_radius.max": "เวรกรรม",
+  "fastload.button.chunk_try_limit": "ขีดจำกัดการลอง chunk",
+  "fastload.button.chunk_try_limit.tooltip": "จำนวนครั้งที่อนุญาตให้คืนค่า chunk เดิมติดต่อกันก่อนจะยกเลิกการ pre-render",
+  "fastload.button.chunk_try_limit.min": "พีซี NASA",
+  "fastload.button.chunk_try_limit.max": "ช้าดั่งหอยทาก"
+}

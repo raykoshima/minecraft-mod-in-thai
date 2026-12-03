@@ -1,0 +1,7 @@
+{
+  "text.autoconfig.taxfreelevels.title": "ระดับที่ปลอดภาษี",
+  "text.autoconfig.taxfreelevels.option.levelBase": "ระดับพื้นฐาน",
+  "text.autoconfig.taxfreelevels.option.levelBase.@Tooltip": "ระดับของผู้เล่นที่เริ่มลดต้นทุนการคราฟต์\nยิ่งค่าพื้นฐานต่ำ ยิ่งลดภาษีได้มาก\n\n0 จะยกเลิกภาษีทั้งหมด\n30 เป็นค่าที่เหมาะสมหากไม่อยากให้ต้นทุนช่วงต้นเกมเปลี่ยนแปลง\n\nหมายเหตุ: สำหรับโต๊ะเสก ค่านี้จะไม่มีทางต่ำกว่า\nข้อกำหนดด้านระดับของโต๊ะ",
+  "text.autoconfig.taxfreelevels.option.removeAnvilLimit": "ยกเลิกขีดจำกัดของทั่ง",
+  "text.autoconfig.taxfreelevels.option.removeAnvilLimit.@Tooltip": "ยกเลิกขีดจำกัดต้นทุน 40 ระดับของทั่ง และ\nข้อความ \"แพงเกินไป!\" ที่เกี่ยวข้อง"
+}

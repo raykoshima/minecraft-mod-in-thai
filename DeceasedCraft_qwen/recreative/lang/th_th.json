@@ -1,0 +1,12 @@
+{
+  "config.recreative.title": "การตั้งค่า Recreative",
+  "config.recreative.category.general": "ทั่วไป",
+  "config.recreative.option.enabled": "เปิดใช้งานมอด",
+  "config.recreative.option.enabled.tooltip": "สลับเปิดหรือปิดการทำงานของมอดทั้งหมด",
+  "config.recreative.option.show_internal_ids": "แสดง ID แท็บภายใน",
+  "config.recreative.option.show_internal_ids.tooltip": "แสดง Registry ID ของแท็บแทนชื่อที่แปลแล้ว มีประโยชน์สำหรับการตั้งค่า recreative_tabs.json",
+  "command.recreative.reload.success": "โหลดค่าการตั้งค่าและแท็บของ Recreative ใหม่สำเร็จ!",
+  "command.recreative.dump.success": "ส่งออก %s ไปยังสำเร็จ",
+  "command.recreative.dump.hover": "คลิกเพื่อเปิดโฟลเดอร์ไฟล์ส่งออก",
+  "command.recreative.dump.failure": "ไม่สามารถส่งออก %s ได้! กรุณาตรวจสอบไฟล์บันทึกสำหรับข้อผิดพลาด"
+}

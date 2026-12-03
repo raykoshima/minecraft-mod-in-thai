@@ -1,0 +1,12 @@
+{
+  "gamerule.ironGolemRegenPower.description": "ระดับผลฟื้นฟูที่ไอออนโกเลมได้รับเมื่อไม่อยู่ภายใต้ภัยคุกคาม",
+  "effect.horde_hoard.thinking": "กำลังคิด",
+  "gamerule.hordeStacking.description": "ฝูงซอมบี้ไต่ปีนขึ้นไปบนตัวกันเอง",
+  "gamerule.hordeMultiplying": "ฝูงซอมบี้เพิ่มจำนวน",
+  "gamerule.hordeSmashingPower": "พลังบดขยี้ของฝูง",
+  "gamerule.hordeSmashingPower.description": "พลังทำลายของฝูง ค่าที่แนะนำคือ 3 หรือ 4 ค่ายิ่งน้อยยิ่งรุนแรง ค่ายิ่งมากยิ่งอ่อน",
+  "effect.enhanced_hordes.thinking": "กำลังคิด",
+  "gamerule.hordeMultiplying.description": "มอบฝูงจะขุดมอบตัวอื่นขึ้นมาจากพื้นดินเพิ่ม",
+  "gamerule.hordeStacking": "ฝูงซอมบี้ซ้อนทับ",
+  "gamerule.ironGolemRegenPower": "ระดับการฟื้นฟูของไอออนโกเลม"
+}

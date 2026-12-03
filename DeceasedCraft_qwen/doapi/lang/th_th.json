@@ -1,0 +1,23 @@
+{
+  "block.doapi.standard": "ธงแห่งการสะสมครบถ้วน (Completionist Banner)",
+  "block.doapi.wall_standard": "ธงแห่งการสะสมครบถ้วนติดผนัง (Completionist Wall Banner)",
+  "sound.doapi.cabinet_close": "เสียงปิดตู้",
+  "sound.doapi.cabinet_open": "เสียงเปิดตู้",
+  "sound.doapi.drawer_close": "เสียงปิดลิ้นชัก",
+  "sound.doapi.drawer_open": "เสียงเปิดลิ้นชัก",
+  "sound.doapi.cake_cut": "เสียงหั่นเค้ก",
+  "sound.doapi.typewriter": "เสียงพิมพ์ดีด",
+  "sound.doapi.dinner_bell": "เสียงระฆังมื้ออาหาร",
+  "sound.doapi.brewstation_ambient": "เสียงฮัมของเตาต้มหมัก",
+  "sound.doapi.brewstation_oven": "เสียงเตาอบแตกเปรี๊ยะ",
+  "sound.doapi.brewstation_timer": "เสียงติ๊กต็อกของนาฬิกาจับเวลา",
+  "sound.doapi.brewstation_kettle": "เสียงฟองสบู่แตก",
+  "sound.doapi.brewstation_whistle": "เสียงนกหวีด",
+  "sound.doapi.breath": "เสียงลมหายใจ",
+  "sound.doapi.beer_elemental_death": "เสียงแอลกอฮอล์สลายตัว",
+  "sound.doapi.beer_elemental_ambient": "เสียงแวดล้อมของแอลกอฮอล์",
+  "sound.doapi.beer_elemental_hurt": "เสียงแอลกอฮอล์บาดเจ็บ",
+  "sound.doapi.beer_elemental_attack": "เสียงแอลกอฮอล์โจมตี",
+  "sound.doapi.timer_ticking": "เสียงติ๊กต็อกของนาฬิกาจับเวลา",
+  "pack.source.builtinMod": "ติดตั้งมาในตัว: %s"
+}

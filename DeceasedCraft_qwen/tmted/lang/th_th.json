@@ -1,0 +1,19 @@
+{
+  "advancements.a_little_woozy.descr": "ดื่มสักนิด...",
+  "advancements.a_little_woozy.title": "มึนหัวเล็กน้อย",
+  "item.tmted.bottle_of_wodka": "ขวดวอดก้า (Bottle of Wodka)",
+  "item.tmted.wheat_flour": "แป้งสาลี (Wheat Flour)",
+  "fluid.tmted.apple_cider": "ไซเดอร์แอปเปิ้ล",
+  "fluid_type.tmted.apple_cider": "ไซเดอร์แอปเปิ้ล",
+  "block.tmted.apple_cider": "ไซเดอร์แอปเปิ้ล (Apple Cider)",
+  "fluid.tmted.melon_juice": "น้ำแตงโม",
+  "fluid_type.tmted.melon_juice": "น้ำแตงโม",
+  "block.tmted.melon_juice": "น้ำแตงโม (Melon Juice)",
+  "block.tmted.tomato_sauce": "ซอสมะเขือเทศ (Tomato Sauce)",
+  "fluid.tmted.tomato_sauce": "ซอสมะเขือเทศ",
+  "fluid_type.tmted.tomato_sauce": "ซอสมะเขือเทศ",
+  "item.tmted.milk_bucket": "ถังนม (Milk Bucket)",
+  "block.tmted.milk": "นม (Milk)",
+  "fluid.tmted.milk": "นม",
+  "fluid_type.tmted.milk": "นม"
+}

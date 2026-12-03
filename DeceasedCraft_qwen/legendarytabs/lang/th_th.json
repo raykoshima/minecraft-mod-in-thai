@@ -1,0 +1,15 @@
+{
+  "tooltip.legendarytabs.tab.backpack.description": "กระเป๋าเป้",
+  "tooltip.legendarytabs.tab.body_damage.description": "พลังชีวิต",
+  "tooltip.legendarytabs.tab.ftb_quests.description": "ภารกิจ",
+  "tooltip.legendarytabs.tab.ftb_teams.description": "ทีม",
+  "tooltip.legendarytabs.tab.inventory.description": "อินเวนทอรี่",
+  "tooltip.legendarytabs.tab.reskillable.description": "ทักษะ",
+  "tooltip.legendarytabs.tab.reskillable_reimagined.description": "ทักษะ",
+  "tooltip.legendarytabs.tab.map_atlases.description": "แผนที่",
+  "tooltip.legendarytabs.tab.xaeros_map.description": "แผนที่",
+  "tooltip.legendarytabs.tab.journey_map.description": "แผนที่",
+  "tooltip.legendarytabs.tab.diet.description": "โภชนาการ",
+  "tooltip.legendarytabs.tab.passive_skill_tree.description": "แผนผังทักษะ",
+  "tooltip.legendarytabs.tab.pufferfish_skills.description": "แผนผังทักษะ"
+}

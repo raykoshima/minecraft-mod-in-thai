@@ -1,0 +1,9 @@
+{
+  "item.dummmmmmy.target_dummy": "หุ่นซ้อมรบ (Target Dummy)",
+  "entity.dummmmmmy.target_dummy": "หุ่นซ้อมรบ",
+  "message.dummmmmmy.dps": "ความเสียหายต่อวินาที %1$s",
+  "message.dummmmmmy.hps": "ค่าพลังชีวิตต่อวินาที %1$s",
+  "message.dummmmmmy.single": "%1$s: %2$s",
+  "message.dummmmmmy.double": "%1$s: %2$s, %3$s",
+  "message.dummmmmmy.crit": "%d (%d ครั้ง)"
+}

@@ -1,0 +1,17 @@
+{
+  "block.legendarysurvivaladdon.cooler": "เครื่องทำความเย็น (Cooler)",
+  "block.legendarysurvivaladdon.heater": "เครื่องทำความร้อน (Heater)",
+  "block.legendarysurvivaladdon.fan": "พัดลมระบายความร้อน (Cooling Fan)",
+  "item.legendarysurvivaladdon.cooler": "บล็อกเครื่องทำความเย็น (Cooler Block)",
+  "item.legendarysurvivaladdon.heater": "บล็อกเครื่องทำความร้อน (Heater Block)",
+  "tooltip.legendarysurvivaladdon.cooler": "สร้างความเย็นในรัศมี 30 บล็อก",
+  "tooltip.legendarysurvivaladdon.heater": "ให้ความอบอุ่นในรัศมี 30 บล็อก",
+  "message.legendarysurvivaladdon.insufficient_power": "แรงบิดไม่เพียงพอ!",
+  "message.legendarysurvivaladdon.overheating": "คำเตือน: ตรวจพบความร้อนสูงเกินไป!",
+  "category.legendarysurvivaladdon": "ส่วนเสริม Legendary Survival",
+  "key.legendarysurvivaladdon.toggle_cooling": "สลับโหมดทำความเย็น",
+  "key.legendarysurvivaladdon.toggle_heating": "สลับโหมดทำความร้อน",
+  "status.legendarysurvivaladdon.active": "ทำงาน",
+  "status.legendarysurvivaladdon.inactive": "ไม่ทำงาน",
+  "itemGroup.lsa_creative_tab": "ส่วนเสริม LSO"
+}

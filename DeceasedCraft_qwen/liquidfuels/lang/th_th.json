@@ -1,0 +1,11 @@
+{
+  "block.liquidfuels.small_fuel_tank": "ถังเชื้อเพลิงขนาดเล็ก (Small Fuel Tank)",
+  "block.liquidfuels.fuel_tank": "ถังเชื้อเพลิง (Fuel Tank)",
+  "block.liquidfuels.large_fuel_tank": "ถังเชื้อเพลิงขนาดใหญ่ (Large Fuel Tank)",
+  "itemGroup.liquidfuels.main": "เชื้อเพลิงเหลว",
+  "tooltip.liquidfuels.empty": "ว่างเปล่า - %s mB",
+  "tooltip.liquidfuels.fluid": "%s: %s / %s mB",
+  "tooltip.liquidfuels.fuel_unit": "ใช้ %s mB ต่อการใช้งาน",
+  "jei.liquidfuels.liquid_fuel": "เชื้อเพลิงเหลว",
+  "jei.liquidfuels.burn_time": "หลอมได้ %s ชิ้น"
+}

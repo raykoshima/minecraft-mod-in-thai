@@ -1,0 +1,22 @@
+{
+  "item.cable_facades.facade_wrench": "ประแจแผ่นปิด (Facade Wrench)",
+  "cable_facades.tooltip.toggle_transparency": "คลิกขวาเพื่อเปิด/ปิดความโปร่งใสของแผ่นปิด",
+  "cable_facades.tooltip.current_state": "สถานะปัจจุบัน: ",
+  "cable_facades.tooltip.enabled": "เปิดใช้",
+  "cable_facades.tooltip.disabled": "ปิดใช้",
+  "cable_facades.message.transparency_enabled": "ความโปร่งใสของแผ่นปิดขณะนี้อยู่ที่ ",
+  "cable_facades.message.shaders_warning": "⚠ ",
+  "cable_facades.message.shaders_detected": "ตรวจพบ Shaders: ",
+  "cable_facades.message.transparency_may_not_work": "ความโปร่งใสของแผ่นปิดอาจทำงานไม่ถูกต้อง",
+  "cable_facades.message.directional_facade_update": "Cable Facades 2.0 เพิ่มแผ่นปิดแบบมีทิศทาง ข้อความนี้แสดงเพียงครั้งเดียว ลองดูได้เลย",
+  "cable_facades.facade.name_prefix": "แผ่นปิด - ",
+  "cable_facades.facade.empty": "แผ่นปิด - ว่าง",
+  "cable_facades.directional_facade.name_prefix": "แผ่นปิดแบบมีทิศทาง - ",
+  "cable_facades.directional_facade.empty": "แผ่นปิดแบบมีทิศทาง - ว่าง",
+  "item.cable_facades.directional_facade": "แผ่นปิดแบบมีทิศทาง (Directional Facade)",
+  "cable_facades.creative_tab": "หน้าปกสายไฟ",
+  "cable_facades.error.cannot_facade_itself": "ไม่สามารถใช้บล็อกปิดทับตัวมันเองได้",
+  "cable_facades.error.block_disabled": "บล็อกนี้ไม่สามารถใช้เป็นแผ่นปิดได้ (ปิดไว้ในค่า config)",
+  "cable_facades.jei.facade_any_block": "แผ่นปิด - บล็อกใดก็ได้",
+  "cable_facades.jei.any_block": "บล็อกใดก็ได้"
+}

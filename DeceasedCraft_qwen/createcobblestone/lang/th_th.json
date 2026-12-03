@@ -1,0 +1,6 @@
+{
+  "itemGroup.create_cobblestone": "หินกรวดจาก Create",
+  "block.createcobblestone.mechanical_generator": "เครื่องกำเนิดพลังงานกล (Mechanical Generator)",
+  "block.createcobblestone.generators.hovertext.itemprefix": "ผลิต: ",
+  "block.createcobblestone.generators.hovertext.no_item": "คลิกที่เครื่องกำเนิดด้วยหินชนิดใดชนิดหนึ่ง เพื่อกำหนดประเภทของเครื่องกำเนิด"
+}

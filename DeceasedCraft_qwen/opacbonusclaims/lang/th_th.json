@@ -1,0 +1,15 @@
+{
+  "item.opacbonusclaims.common_claim": "โบนัสสิทธิ์ครอบครองพื้นที่ +1 (Bonus Claim +1)",
+  "item.opacbonusclaims.uncommon_claim": "โบนัสสิทธิ์ครอบครองพื้นที่ +3 (Bonus Claim +3)",
+  "item.opacbonusclaims.rare_claim": "โบนัสสิทธิ์ครอบครองพื้นที่ +5 (Bonus Claim +5)",
+  "item.opacbonusclaims.epic_claim": "โบนัสสิทธิ์ครอบครองพื้นที่ +10 (Bonus Claim +10)",
+  "item.opacbonusclaims.common_forceload": "โบนัสบังคับโหลด +1 (Bonus Forceload +1)",
+  "item.opacbonusclaims.uncommon_forceload": "โบนัสบังคับโหลด +3 (Bonus Forceload +3)",
+  "item.opacbonusclaims.rare_forceload": "โบนัสบังคับโหลด +5 (Bonus Forceload +5)",
+  "item.opacbonusclaims.epic_forceload": "โบนัสบังคับโหลด +10 (Bonus Forceload +10)",
+  "item_group.opacbonusclaims.main": "โบนัสสิทธิ์ครอบครอง OPAC",
+  "message.opacbonusclaims.claims.added": "เพิ่มสิทธิ์ครอบครองพื้นที่โบนัส %d สำหรับ %s รวมทั้งหมด: %d",
+  "message.opacbonusclaims.claims.removed": "ลบสิทธิ์ครอบครองพื้นที่โบนัส %d สำหรับ %s รวมทั้งหมด: %d",
+  "message.opacbonusclaims.forceloads.added": "เพิ่มสิทธิ์บังคับโหลดโบนัส %d สำหรับ %s รวมทั้งหมด: %d",
+  "message.opacbonusclaims.forceloads.removed": "ลบสิทธิ์บังคับโหลดโบนัส %d สำหรับ %s รวมทั้งหมด: %d"
+}

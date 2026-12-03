@@ -1,0 +1,12 @@
+{
+  "key.toggleLiquids": "สลับมุมมองของเหลว",
+  "key.toggleVisible": "สลับการแสดงข้อมูล",
+  "key.categories.theoneprobe": "The One Probe",
+  "item.theoneprobe.probe": "The One Probe",
+  "item.theoneprobe.probe_goggles": "The One Probe (เครื่องประดับ) (The One Probe (Bauble))",
+  "item.theoneprobe.diamond_helmet_probe": "หมวกเกราะเพชรติดเครื่องตรวจ (Diamond Helmet with Probe)",
+  "item.theoneprobe.gold_helmet_probe": "หมวกเกราะทองติดเครื่องตรวจ (Golden Helmet with Probe)",
+  "item.theoneprobe.iron_helmet_probe": "หมวกเกราะเหล็กติดเครื่องตรวจ (Iron Helmet with Probe)",
+  "item.theoneprobe.creativeprobe": "The Creative Probe",
+  "item.theoneprobe.probenote": "คู่มือการใช้งาน The One Probe (The One Probe Read Me)"
+}

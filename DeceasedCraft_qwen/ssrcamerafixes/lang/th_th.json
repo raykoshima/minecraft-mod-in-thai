@@ -1,0 +1,7 @@
+{
+  "key.categories.ssrcamerafixes": "การแก้ไขกล้อง SSR",
+  "key.ssrcamerafixes.shoulder_cycle": "สลับมุมมองไหล่ (ขวา, ซ้าย, เหนือหัว)",
+  "ssrcamerafixes.toast.shoulder.right": "ไหล่: ขวา",
+  "ssrcamerafixes.toast.shoulder.left": "ไหล่: ซ้าย",
+  "ssrcamerafixes.toast.shoulder.overhead": "ไหล่: เหนือหัว"
+}

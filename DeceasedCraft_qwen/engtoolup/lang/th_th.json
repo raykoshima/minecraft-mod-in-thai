@@ -1,0 +1,17 @@
+{
+  "block.engtoolup.storage_drill": "บล็อกหัวเจาะเก็บของ (Block of Drills)",
+  "item.engtoolup.magnetic_drill_extender": "หัวต่อหัวเจาะแม่เหล็ก (Magnetic Drill Extender)",
+  "item.engtoolup.steel_spring": "สปริงเหล็กกล้า (Steel Spring)",
+  "item.engtoolup.lead_drillhead": "หัวเจาะตะกั่ว (Lead Drillhead)",
+  "item.engtoolup.prospector_box": "กล่องอุปกรณ์สำรวจ (Prospector Box)",
+  "item.engtoolup.prospector_drillhead": "หัวเจาะนักสำรวจ (Prospector Drillhead)",
+  "item.engtoolup.flashlight": "ไฟฉาย (Flashlight)",
+  "item.engtoolup.fluid_sensor": "เซนเซอร์ของเหลว (Fluid Sensor)",
+  "item.engtoolup.antiblast_plate": "แผ่นกันแรงระเบิด (Antiblast Plate)",
+  "itemGroup.engtoolup": "อัปเกรดเครื่องมือช่าง",
+  "manual.immersiveengineering.engineers_tool_upgrades": "อัปเกรดเครื่องมือช่าง",
+  "key.categories.engtoolup": "อัปเกรดเครื่องมือช่าง",
+  "key.engtoolup.openManualEntry": "เปิดคู่มือใช้งาน",
+  "tooltip.engtoolup.openManualEntry": "กด %s ค้างไว้เพื่อดูรายละเอียด",
+  "tooltip.engtoolup.noKeyToManual": "ตั้งค่าปุ่มลัดเพื่อดูรายละเอียด"
+}

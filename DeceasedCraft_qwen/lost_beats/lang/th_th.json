@@ -1,0 +1,19 @@
+{
+  "menu.lostbeats.by_building": "ตามอาคาร",
+  "menu.lostbeats.by_multi_building": "ตามกลุ่มอาคาร",
+  "menu.lostbeats.by_city_style": "ตามสไตล์เมือง",
+  "menu.lostbeats.by_event": "ตามเหตุการณ์",
+  "menu.lostbeats.yield_to_lower_priority": "สละให้",
+  "menu.lostbeats.yield_to_lower_priority.true": "Yes",
+  "menu.lostbeats.yield_to_lower_priority.true.tooltip": "เมื่อเลือกชุดเงื่อนไขใหม่ แทร็กของเงื่อนไขลำดับความสำคัญต่ำกว่าจะเริ่มเล่นทันที",
+  "menu.lostbeats.yield_to_lower_priority.false": "No",
+  "menu.lostbeats.yield_to_lower_priority.false.tooltip": "เมื่อเลือกชุดเงื่อนไขใหม่ แทร็กของเงื่อนไขลำดับความสำคัญต่ำกว่าจะรอจนกว่าแทร็กปัจจุบันจะเล่นจบจึงจะเริ่มเล่น",
+  "menu.lostbeats.edit": "แก้ไข",
+  "menu.lostbeats.edit_song_regexes": "แก้ไข Regex ของเพลง",
+  "menu.lostbeats.edit_song_regexes.tooltip": "แก้ไข Regex ของเพลงที่ใช้กำหนดว่าเสียงใดถือเป็นเพลง",
+  "menu.lostbeats.song_regexes": "Regex ของเพลง",
+  "menu.lostbeats.add_regex": "เพิ่ม Regex",
+  "menu.lostbeats.add_regex_tooltip": "เพิ่ม Regex ใหม่ลงในรายการ Regex ของเพลง",
+  "menu.lostbeats.delete_regex": "ลบ Regex",
+  "menu.lostbeats.delete_regex_tooltip": "ลบ Regex ที่เลือกออกจากรายการ Regex ของเพลง"
+}

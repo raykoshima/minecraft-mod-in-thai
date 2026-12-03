@@ -1,0 +1,14 @@
+{
+  "options.showAll": "แสดงทั้งหมด",
+  "options.showConflicts": "แสดงความขัดแย้ง",
+  "options.showNone": "แสดงปุ่มที่ยังไม่กำหนด",
+  "options.availableKeys": "ปุ่มที่มีให้ใช้",
+  "options.sort": "เรียงลำดับ",
+  "options.category": "หมวดหมู่",
+  "options.key": "ปุ่ม",
+  "options.sortNone": "None",
+  "options.sortAZ": "ก->ฮ",
+  "options.sortZA": "ฮ->ก",
+  "options.toggleFree": "สลับโหมดอิสระ",
+  "options.confirmReset": "ยืนยัน?"
+}

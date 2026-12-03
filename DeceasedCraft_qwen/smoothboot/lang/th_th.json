@@ -1,0 +1,16 @@
+{
+  "text.autoconfig.smoothboot.title": "Smooth Boot",
+  "text.autoconfig.smoothboot.option.threadCount": "จำนวนเธรด",
+  "text.autoconfig.smoothboot.option.threadCount.bootstrap": "จำนวนเธรดเวิร์กเกอร์ Bootstrap",
+  "text.autoconfig.smoothboot.option.threadCount.bootstrap.@Tooltip[0]": "หมายเหตุ: การเพิ่มจำนวนอาจทำให้ประสิทธิภาพลดลง",
+  "text.autoconfig.smoothboot.option.threadCount.bootstrap.@Tooltip[1]": "แนะนำให้อยู่ที่ 1",
+  "text.autoconfig.smoothboot.option.threadCount.main": "จำนวนเธรดเวิร์กเกอร์หลัก",
+  "text.autoconfig.smoothboot.option.threadCount.main.@Tooltip[0]": "ค่านี้มีผลอย่างมากต่อเวลาในการโหลด",
+  "text.autoconfig.smoothboot.option.threadCount.main.@Tooltip[1]": "อาจมีผลต่อประสิทธิภาพภายในเกมด้วย",
+  "text.autoconfig.smoothboot.option.threadPriority": "ความสำคัญของเธรด",
+  "text.autoconfig.smoothboot.option.threadPriority.game": "ความสำคัญของเธรดเกม",
+  "text.autoconfig.smoothboot.option.threadPriority.bootstrap": "ความสำคัญของเวิร์กเกอร์ Bootstrap",
+  "text.autoconfig.smoothboot.option.threadPriority.main": "ความสำคัญของเวิร์กเกอร์หลัก",
+  "text.autoconfig.smoothboot.option.threadPriority.io": "ความสำคัญของเวิร์กเกอร์ IO",
+  "text.autoconfig.smoothboot.option.threadPriority.integratedServer": "ความสำคัญของเธรดเซิร์ฟเวอร์ในตัว"
+}

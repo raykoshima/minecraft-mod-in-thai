@@ -1,0 +1,13 @@
+{
+  "text.nowheel.title": "ไร้ล้อ",
+  "text.nowheel.category.general": "ทั่วไป",
+  "text.nowheel.category.advanced": "การตั้งค่าขั้นสูง",
+  "text.nowheel.overrideEntityCulling": "ลิมิตการตัด Entity ทับซ้อน",
+  "text.nowheel.overrideEntityCulling.tooltip": "บังคับค่าการตั้งค่า Entity Culling เพื่อตัดสิ่งปลูกสร้าง (Contraptions) ที่ปกติไม่ถูกตัดทิ้ง สามารถปรับปรุงประสิทธิภาพในบางสถานการณ์ ต้องรีสตาร์ทเกม",
+  "text.nowheel.tickCulling": "การตัด Tick",
+  "text.nowheel.tickCulling.tooltip": "ข้ามการคำนวณ Tick ฝั่งไคลเอนต์ของเครื่องจักร Create ที่ถูกตัดทิ้ง ช่วยปรับปรุงประสิทธิภาพ ปิดหากคุณพบว่าบางอย่างไม่ได้เคลื่อนไหวถูกต้อง",
+  "text.nowheel.distanceCulling": "การตัดตามระยะทาง",
+  "text.nowheel.distanceCulling.tooltip": "ตัดสิ่งของที่ Entity Culling ติดตามไม่ได้ ช่วยปรับปรุงประสิทธิภาพเมื่อตั้งค่า Render Distance ไว้ที่ 8 ขึ้นไป",
+  "text.nowheel.forceRemoving": "บังคับใช้ระบบลบข้อมูลแบบเก่า",
+  "text.nowheel.forceRemoving.tooltip": "เปิดใช้เฉพาะเมื่อประสิทธิภาพต่ำกว่าเวอร์ชัน Nowheel ก่อนหน้าอย่างมีนัยสำคัญ บังคับให้ใช้ระบบลบข้อมูลแบบเดิมใน Flywheel Backend แบบอ้อม"
+}

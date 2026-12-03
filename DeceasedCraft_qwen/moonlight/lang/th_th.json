@@ -1,0 +1,12 @@
+{
+  "fluid.moonlight.generic_fluid": "ของเหลวไร้ชื่อ",
+  "item.minecraft.potion_lingering": "โพชั่นตกค้าง (Lingering Potion)",
+  "item.minecraft.potion_splash": "โพชั่นขว้าง (Splash Potion)",
+  "gui.moonlight.open_mod_page": "เปิดหน้า CurseForge ของ %s",
+  "tooltip.moonlight.media.partner_server": "ต้องการเซิร์ฟเวอร์ไหม? ใช้งานบริการจาก %s",
+  "message.moonlight.anti_repost": "ดูเหมือนว่าคุณจะดาวน์โหลด %1$s จากเว็บไซต์หลอกลวง :( โปรดรับเวอร์ชันจริง %2$s",
+  "message.moonlight.anti_repost_link": "ที่นี่",
+  "wood_type.twilightforest.dark": "ไม้มืด",
+  "leaves_type.twilightforest.dark": "ใบไม้มืด",
+  "leaves_type.ulterlands.souldrained": "ใบไม้กลายเป็นหิน"
+}

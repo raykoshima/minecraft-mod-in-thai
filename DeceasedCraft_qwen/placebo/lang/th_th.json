@@ -1,0 +1,8 @@
+{
+  "key.categories.placebo": "ยาหลอก",
+  "placebo.toggleTrails": "สลับเส้นทางผู้สนับสนุน",
+  "placebo.toggleWings": "สลับปีกผู้สนับสนุน",
+  "placebo.cmd.serialize_success": "บันทึก %s ไปยัง %s แล้ว",
+  "placebo.cmd.serialize_failure": "เกิดข้อผิดพลาดระหว่างกระบวนการแปลงข้อมูล",
+  "placebo.cmd.not_found": "ไม่พบ %s"
+}

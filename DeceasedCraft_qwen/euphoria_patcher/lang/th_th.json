@@ -1,0 +1,19 @@
+{
+  "euphoria_patcher.button.support": "สนับสนุน EP",
+  "euphoria_patcher.button.update": "อัปเดต EP!",
+  "euphoria_patcher.tooltip.support": "สนับสนุน Euphoria Patches!",
+  "euphoria_patcher.tooltip.update": "อัปเดต Euphoria Patches!",
+  "euphoria_patcher.tooltip.remove": "ลบปุ่มสนับสนุน?",
+  "euphoria_patcher.tooltip.remove.hint": "(คลิกพร้อม SHIFT เพื่อลบ)",
+  "euphoria_patcher.donation.line1": "สวัสดี!",
+  "euphoria_patcher.donation.line2": "ดีใจที่คุณกำลังสนุกกับ %s!",
+  "euphoria_patcher.donation.line2.highlight": "Euphoria Patches",
+  "euphoria_patcher.donation.line3": "การเพิ่มการตั้งค่า เอฟเฟกต์ และฟีเจอร์ใหม่ๆ ต้องใช้ %s ในการพัฒนา",
+  "euphoria_patcher.donation.line3.highlight": "เวลาอันยาวนาน",
+  "euphoria_patcher.donation.line4": "หากคุณชอบบรรยากาศพิเศษในโลกของคุณ โปรดพิจารณา %s",
+  "euphoria_patcher.donation.line4.highlight": "สนับสนุนโปรเจกต์",
+  "euphoria_patcher.donation.line5": "ขอบคุณที่ใช้งาน Euphoria Patches <3",
+  "euphoria_patcher.donation.button": "สนับสนุนโปรเจกต์",
+  "fml.menu.mods.info.description.euphoria_patcher": "มอดที่ติดตั้งส่วนเสริม Euphoria Patches ให้กับ Complementary Shaders.\nเปิดใช้งานและเปลี่ยนการตั้งค่า Euphoria Patches ได้ในเมนูการตั้งค่า shaderpack\nรายงานปัญหาผ่าน Discord!",
+  "modmenu.descriptionTranslation.euphoria_patcher": "มอดที่ติดตั้งส่วนเสริม Euphoria Patches ให้กับ Complementary Shaders.\nเปิดใช้งานและเปลี่ยนการตั้งค่า Euphoria Patches ได้ในเมนูการตั้งค่า shaderpack\nรายงานปัญหาผ่าน Discord!"
+}
