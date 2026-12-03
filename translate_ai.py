@@ -78,6 +78,20 @@ make everyday items sound like formal paperwork.
 - Radiation → กัมมันตรังสี
 - Bite → รอยกัด
 - Cure → ยารักษา
+- Wasteland → ดินแดนรกร้าง
+- Portal → ประตูมิติ
+- Reactor → เตาปฏิกรณ์
+- Control Rod → แท่งควบคุม
+- Fire Control (turrets) → ระบบควบคุมการยิง
+
+## Other fixed terms
+- Mangrove → ไม้โกงกาง
+- Crimson / Warped (Nether wood types) → ไม้คริมสัน / ไม้วอร์ป (not a colour)
+- Sofa → โซฟา
+- Write every Thai word fully in Thai script; never mix Latin letters into the
+  middle of a Thai word (wrong: "โซfa", right: "โซฟา").
+- Guidebook and quest journal entries are written by the player in first
+  person: "I" → ฉัน (never ผม).
 
 ## Standard Minecraft Terminology (always use these)
 - Armor → ชุดเกราะ
@@ -158,7 +172,7 @@ def needs_translation(value: str) -> bool:
     return True
 
 def extract_format_codes(text: str) -> list[str]:
-    return re.findall(r'§[0-9a-fk-or]|&[0-9a-fk-or]|%[sd]|\{[^}]+\}', text)
+    return re.findall(r'§[0-9a-fk-or]|&[0-9a-fk-or]|%%|%(?:\d+\$)?[sdf]|\{[^}]+\}|\n', text)
 
 def make_client():
     if PROVIDER == "anthropic":
@@ -243,17 +257,27 @@ def translate_batch(client, batch: dict[str, str]) -> dict[str, str]:
 
 CJK = re.compile(r"[぀-ヿ㐀-鿿가-힯]")
 BROKEN_CODE = re.compile(r"[§&](?![0-9a-fk-or])")  # e.g. "§า"
+# Cyrillic, Arabic, Devanagari, Lao, Myanmar: never expected in Thai output
+OTHER_SCRIPT = re.compile(r"[Ѐ-ӿ؀-ۿऀ-ॿ຀-໿က-႟]")
+
+
+def fix_newlines(original: str, translated: str) -> str:
+    """Models sometimes write a literal backslash-n instead of a line break."""
+    if "\n" in original and "\\n" not in original:
+        return translated.replace("\\n", "\n")
+    return translated
 
 
 def validate_translation(original: str, translated: str) -> bool:
     # Some models (Qwen) leak Chinese words into Thai output
     if CJK.search(translated) and not CJK.search(original):
         return False
+    if OTHER_SCRIPT.search(translated) and not OTHER_SCRIPT.search(original):
+        return False
     if len(BROKEN_CODE.findall(translated)) > len(BROKEN_CODE.findall(original)):
         return False
-    orig_codes = set(extract_format_codes(original))
-    trans_codes = set(extract_format_codes(translated))
-    return orig_codes == trans_codes
+    # same codes, placeholders and line breaks, the same number of times each
+    return sorted(extract_format_codes(original)) == sorted(extract_format_codes(translated))
 
 def translate_chunk(client, chunk: dict[str, str], label: str) -> tuple[dict[str, str], int]:
     """Translate one batch. Returns (accepted translations, failed count)."""
@@ -266,6 +290,8 @@ def translate_chunk(client, chunk: dict[str, str], label: str) -> tuple[dict[str
     accepted, failed = {}, 0
     for k, original in chunk.items():
         translated = translations.get(k) or translations.get(original)
+        if isinstance(translated, str):
+            translated = fix_newlines(original, translated)
         if not translated:
             failed += 1
         elif not validate_translation(original, translated):

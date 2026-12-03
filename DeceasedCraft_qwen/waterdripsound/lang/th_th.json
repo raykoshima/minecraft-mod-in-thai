@@ -12,6 +12,6 @@
   "config.waterdripsound.blockAnimateNotSupported": "§eตัวเลือกอนุภาคของบล็อกถูกปิดเนื่องจากความขัดแย้งกับมอด:",
   "config.waterdripsound.blockAnimateNotSupported.effective": "§eมอด \"Effective\" มีฟีเจอร์นี้แล้ว",
   "config.waterdripsound.useDripstoneSounds": "ใช้เสียงจากหินหยดน้ำ",
-  "tooltip.config.waterdripsound.useDripstoneSounds": "หากเปิดใช้ จะใช้เสียงหยดน้ำ/ลาวาจาก\nหินหยดน้ำ (Dripstone) ที่เพิ่มในเวอร์ชัน 1.17\nหากปิด จะใช้เสียงจากเวอร์ชันเก่าของมอดนี้",
+  "tooltip.config.waterdripsound.useDripstoneSounds": "หากเปิดใช้งาน จะใช้เสียงหยดน้ำ/ลาวาจากหินหยดน้ำ\n ที่เพิ่มมาในเวอร์ชัน 1.17\nหากปิดใช้งาน จะใช้เสียงจากเวอร์ชันเก่า\n ของมอด",
   "config.waterdripsound.soundCategory": "หมวดหมู่เสียงหยดน้ำ"
 }

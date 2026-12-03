@@ -253,7 +253,7 @@
   "tooltip.legendarysurvivaloverhaul.body_heal_item.whole_body": "ฟื้นฟูอวัยวะทุกส่วน",
   "tooltip.legendarysurvivaloverhaul.body_heal_item.healing_value": "ฟื้นฟูพลังชีวิต %s ในเวลา %s วินาที",
   "tooltip.legendarysurvivaloverhaul.body_heal_item.morphine": "บล็อกทุกเอฟเฟกต์จากอวัยวะที่ได้รับบาดเจ็บ",
-  "tooltip.legendarysurvivaloverhaul.potion_with_effectChance": "%s%% %s",
+  "tooltip.legendarysurvivaloverhaul.potion_with_effectChance": "โอกาส %s%% ที่%s",
   "tooltip.legendarysurvivaloverhaul.block_temperature": "เมื่อ {}:\nอุณหภูมิ {}",
   "tooltip.legendarysurvivaloverhaul.block_thirst": "เมื่อ {}:\n{}",
   "tooltip.legendarysurvivaloverhaul.provides_shade": "ให้ร่มเงาเมื่อแสงแดดแผดเผา",

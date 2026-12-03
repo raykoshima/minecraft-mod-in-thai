@@ -78,7 +78,7 @@
   "tooltip.lrtactical.shift_hint": "กด [Shift] ค้างเพื่อดูรายละเอียด",
   "effect.lrtactical.blinded": "ตาบอด",
   "effect.lrtactical.deafened": "หูหนวก",
-  "effect.lrtactical.flammable": "ติดไฟ",
+  "effect.lrtactical.flammable": "ติดไฟง่าย",
   "enchantment.lrtactical.backstab": "ลอบสังหาร",
   "config.lrtactical.effect": "เอฟเฟกต์",
   "config.lrtactical.effect.blackflash": "แบล็กแฟลช",

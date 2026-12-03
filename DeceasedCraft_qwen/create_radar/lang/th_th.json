@@ -6,7 +6,7 @@
   "block.create_radar.data_link": "ลิงก์ข้อมูล (Data Link)",
   "block.create_radar.fire_controller": "ตัวควบคุมการยิง (Fire Controller)",
   "block.create_radar.fire_controller.tooltip.summary": "ปล่อย _สัญญาณเรดสโตน_ เมื่อ _ฐานปืนใหญ่_ ที่ลิงก์กันเข้าเป้า",
-  "block.create_radar.identification_transponder": "ทรานสpondเดอร์ระบุตัวตน (Identification Transponder)",
+  "block.create_radar.identification_transponder": "เครื่องส่งสัญญาณระบุตัวตน (Identification Transponder)",
   "block.create_radar.identification_transponder.tooltip.summary": "",
   "block.create_radar.identification_transponder.tooltip.condition1": "เมื่อวางบนยาน VS2",
   "block.create_radar.identification_transponder.tooltip.behaviour1": "อนุญาตให้ตั้ง _ชื่อ_ และ _รหัสระบุตัวตน_ ของยาน หากรหัสนี้ตรงกับรหัสใน _ตัวกรองระบุตัวตน_ ใน _ตัวควบคุมเครือข่าย_ ยานนั้นจะถูกยกเว้นจากการเล็งเป้าอัตโนมัติ",

@@ -1,7 +1,7 @@
 {
   "language": "ไทย",
   "language.code": "th_th",
-  "language.region": "Thailand",
+  "language.region": "ประเทศไทย",
   "itemGroup.immersiveengineering": "Immersive Engineering",
   "immersiveengineering.config.title": "",
   "tile.harvesterTrolley.ieCrop.name": "รถเข็นเก็บเกี่ยวกัญชงอุตสาหกรรม",
@@ -251,7 +251,7 @@
   "desc.immersiveengineering.info.mineral.pentlandite": "แร่เพนต์แลนด์ไดต์",
   "desc.immersiveengineering.info.mineral.chalcopyrite": "แร่แคลโคไพไรต์",
   "desc.immersiveengineering.info.mineral.laterite": "แร่ลาเทอไรต์",
-  "desc.immersiveengineering.info.mineral.auricupride": "แร่แaurิกอัพไรต์",
+  "desc.immersiveengineering.info.mineral.auricupride": "ออร์ริคูไพรด์",
   "desc.immersiveengineering.info.mineral.galena": "แร่กาเลนา",
   "desc.immersiveengineering.info.mineral.cinnabar": "แร่ซินนาบาร์",
   "desc.immersiveengineering.info.mineral.uraninite": "แร่ยูรานีนีต",

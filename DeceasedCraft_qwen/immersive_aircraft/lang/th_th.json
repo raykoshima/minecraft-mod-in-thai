@@ -101,7 +101,7 @@
   "option.immersive_aircraft.crashExplosionRadius": "รัศมีการระเบิดเมื่อตก",
   "option.immersive_aircraft.crashDamage": "สร้างความเสียหายแก่ผู้เล่นเมื่อตก",
   "option.immersive_aircraft.preventKillThroughCrash": "จะไม่ฆ่าผู้เล่นเมื่อตก",
-  "option.immersive_aircraft.healthBarRow": "ปรับตำแหน่งแถบบarraพลังชีวิตของยานพาหนะ",
+  "option.immersive_aircraft.healthBarRow": "เลื่อนตำแหน่งแถบพลังชีวิตของยานพาหนะ",
   "option.immersive_aircraft.damagePerHealthPoint": "ค่าที่สูงขึ้นทำให้อากาศยานทนทานขึ้น",
   "option.immersive_aircraft.weaponsAreDestructive": "ยอมให้ยุทโธปกรณ์บางชนิดทำลายบล็อกได้",
   "option.immersive_aircraft.dropInventory": "หยอดไอเทมในกระเป๋าออกมา แทนที่จะเก็บไว้ในไอเทมอากาศ",

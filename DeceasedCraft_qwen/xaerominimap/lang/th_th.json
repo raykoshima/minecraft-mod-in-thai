@@ -609,7 +609,7 @@
   "gui.xaero_entity_category_editor_server_enforced": "(บังคับใช้โดยเซิร์ฟเวอร์)",
   "gui.xaero_info_display_editor_server_enforced": "(บังคับใช้โดยเซิร์ฟเวอร์)",
   "gui.xaero_config_redirect_fairplay": "ถูกปิดใช้งานโดยโหมด fair-play ที่บังคับใช้โดยเซิร์ฟเวอร์!",
-  "gui.xaero_config_redirect_safe_mode": "ค่านี้ไม่สามารถแก้ไขได้เมื่อมินิกemapอยู่ในโหมดปลอดภัย",
+  "gui.xaero_config_redirect_safe_mode": "ไม่สามารถแก้ไขค่านี้ได้เมื่อแผนที่ขนาดเล็กอยู่ในโหมดปลอดภัย",
   "gui.xaero_teleport_default_command_rotation": "คำสั่งหมุนตัวมาตรฐานในการวาร์ป",
   "gui.xaero_box_teleport_default_command_rotation": "คำสั่งที่ใช้สำหรับวาร์ปไปยังจุด waypoint พร้อมการหมุนตัว หากไม่ได้กำหนดคำสั่งเฉพาะของ World หรือเฉพาะของเซิร์ฟเวอร์ไว้ในเมนู Options ในหน้าจอ waypoint",
   "gui.xaero_unit_ms": "มิลลิวินาที",

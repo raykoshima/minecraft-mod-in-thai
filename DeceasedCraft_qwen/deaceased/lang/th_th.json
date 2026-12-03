@@ -50,7 +50,7 @@
   "advancements.excavation.descr": "สังหาร Digger ขณะซ่อนอยู่ใต้ดิน",
   "subtitles.facedamaged": "The Face ได้รับความเสียหาย",
   "death.attack.choke.item": "%1$s ถูก%3$s ของ%2$s บีบคอจนตาย",
-  "death.attack.blastdmg.player": "%1$s ถูก%3$s ระเบิดจนเป็นผุยผงขณะพยายามหนี%2$s",
+  "death.attack.blastdmg.player": "%1$s ถูกแรงระเบิดจนสลายเป็นผุยผงขณะพยายามหนีจาก %2$s",
   "advancements.excavation.title": "ไม่เล่นตีสัตว์ใต้ดินให้เจ็บตัว",
   "subtitles.stunnerdeath": "Stunner ล้มลง",
   "advancements.l_4d_2achievementtank.descr": "ทำลายก้อนหินของ The Face กลางอากาศ",

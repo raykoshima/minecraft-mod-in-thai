@@ -13,7 +13,7 @@
   "command.solcarrot.foodlist.size.desc.milestone.more": "คุณต้องกินอีก %s ชนิด เพื่อเพิ่มพลังชีวิตสูงสุด",
   "command.solcarrot.foodlist.clear.success": "รีเซ็ตบันทึกอาหารแล้ว!",
   "command.solcarrot.foodlist.sync.success": "ซิงก์บันทึกอาหารแล้ว!",
-  "message.solcarrot.chat_wrapper": "[SoL: Carrot] %s",
+  "message.solcarrot.chat_wrapper": "[SoL Carrot] %s",
   "message.solcarrot.hearts.singular": "หัวใจหนึ่งดวง",
   "message.solcarrot.hearts.plural": "หัวใจ %s ดวง",
   "message.solcarrot.milestone_achieved": "รสชาติไม่ซ้ำใคร! คุณได้รับ %s!",

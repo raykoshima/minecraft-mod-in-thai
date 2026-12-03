@@ -139,7 +139,7 @@
   "gamerule.artifacts.panicNecklace.speedLevel": "Artifacts: ระดับความเร็วของสร้อยตื่นตระหนก",
   "gamerule.artifacts.pickaxeHeater.enabled": "Artifacts: เปิดใช้งานเครื่องทำความร้อนพลั่ว",
   "gamerule.artifacts.plasticDrinkingHat.drinkingDurationMultiplier": "Artifacts: ตัวคูณระยะเวลาดื่มเครื่องดื่มของหมวดื่มน้ำ",
-  "gamerule.artifacts.plasticDrinkingHat.eatingDurationMultiplier": "Artifacts: ตัวคูณระยะเวลากินอาหารของหมวดื่มน้ำ",
+  "gamerule.artifacts.plasticDrinkingHat.eatingDurationMultiplier": "Artifacts: ตัวคูณระยะเวลากินอาหารของหมวกดื่มน้ำพลาสติก",
   "gamerule.artifacts.pocketPiston.knockbackStrength": "Artifacts: ความแรงแรงกระแทกของลูกสูบพกพา",
   "gamerule.artifacts.powerGlove.attackDamageBonus": "Artifacts: โบนัสความเสียหายจากการโจมตีของถุงมือพลัง",
   "gamerule.artifacts.rootedBoots.doGrowPlantsAfterEating": "Artifacts: รองเท้ารากไม้ปลูกพืชหลังกินอาหาร",

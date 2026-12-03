@@ -452,7 +452,7 @@
   "ftbquests.reward.claim_all": "รับของรางวัลทั้งหมด",
   "ftbquests.reward.collected": "รับของรางวัลแล้ว!",
   "ftbquests.reward.exclude_from_claim_all": "ยกเว้นจากรับทั้งหมด",
-  "ftbquests.reward.exclude_from_claim_all.tooltip": "ข้ามของรางวัลนี้เมื่อกดปุ่ม \"รับทั้งหมด\"\nไม่สามารถตั้งค่านี้ได้สำหรับประเภท Loot, Random และ Choice",
+  "ftbquests.reward.exclude_from_claim_all.tooltip": "ไม่รับรางวัลนี้เมื่อคลิกปุ่ม \"รับทั้งหมด\"\nไม่สามารถตั้งค่านี้ได้สำหรับรางวัลประเภท Loot, Random\nและ Choice",
   "ftbquests.reward.random_bonus": "โบนัสสุ่ม",
   "ftbquests.reward.ftbquests.item": "ไอเทม",
   "ftbquests.reward.ftbquests.item.count": "จำนวน",
