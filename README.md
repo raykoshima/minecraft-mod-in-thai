@@ -17,7 +17,15 @@ This repository is dedicated to translating Minecraft mods and modpack (that I p
 | Modpack   | Source                                                              | Modpack version | Status | Download |
 |-----------|---------------------------------------------------------------------|--------|--------|------|
 | Beyond The Horizon | [![CurseForge Logo](https://raw.githubusercontent.com/TheUsefulLists/assets/main/Images/Platform_Icons/CurseForge.png)Curseforge](https://www.curseforge.com/minecraft/modpacks/bth-beyond-the-horizon) | 1.9 | ⏳ Translating | Click Here |
-| DeceasedCraft | [GitHub](https://github.com/TqLxQuanZ/DeceasedCraft_OpenBeta) | 1.20.1 (Forge) | 🧪 Translated with AI, testing in game | Coming soon |
+| DeceasedCraft | [GitHub](https://github.com/TqLxQuanZ/DeceasedCraft_OpenBeta) | 1.20.1 (Forge) | 🧪 Translated with AI, testing in game | [⬇️ Download](https://github.com/raykoshima/minecraft-mod-in-thai/releases/download/deceasedcraft-v2/DeceasedCraft_Thai_V2.zip) |
+
+---
+
+### Install DeceasedCraft Thai
+
+1. Extract the zip into the modpack's instance folder (the one that contains `mods`) and merge the folders.
+2. In game, enable `DeceasedCraft_Thai_V2.zip` under Options > Resource Packs.
+3. Set the language to Thai under Options > Language.
 
 ---
 
@@ -68,7 +76,15 @@ repo นี้สร้างขึ้นเพื่อแปล Minecraft mods
 | Modpack   | แหล่งที่มา                                                          | เวอร์ชั่น modpack | สถานะ | ดาวน์โหลด |
 |-----------|---------------------------------------------------------------------|--------|--------|------|
 | Beyond The Horizon | [![CurseForge Logo](https://raw.githubusercontent.com/TheUsefulLists/assets/main/Images/Platform_Icons/CurseForge.png)Curseforge](https://www.curseforge.com/minecraft/modpacks/bth-beyond-the-horizon) | 1.9 | ⏳ กำลังแปล | คลิกที่นี่ |
-| DeceasedCraft | [GitHub](https://github.com/TqLxQuanZ/DeceasedCraft_OpenBeta) | 1.20.1 (Forge) | 🧪 แปลด้วย AI แล้ว กำลังเทสต์ในเกม | เร็ว ๆ นี้ |
+| DeceasedCraft | [GitHub](https://github.com/TqLxQuanZ/DeceasedCraft_OpenBeta) | 1.20.1 (Forge) | 🧪 แปลด้วย AI แล้ว กำลังเทสต์ในเกม | [⬇️ ดาวน์โหลด](https://github.com/raykoshima/minecraft-mod-in-thai/releases/download/deceasedcraft-v2/DeceasedCraft_Thai_V2.zip) |
+
+---
+
+### วิธีติดตั้ง DeceasedCraft ภาษาไทย
+
+1. แตกไฟล์ zip ลงในโฟลเดอร์ instance ของ modpack (โฟลเดอร์ที่มี `mods` อยู่) แล้วเลือกรวมโฟลเดอร์
+2. เข้าเกม ไปที่ Options > Resource Packs แล้วเปิดใช้ `DeceasedCraft_Thai_V2.zip`
+3. ไปที่ Options > Language แล้วเลือกภาษาไทย
 
 ---
 
